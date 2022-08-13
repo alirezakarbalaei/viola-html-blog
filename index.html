@@ -1,0 +1,398 @@
+<!doctype html>
+<html lang="fa">
+  <head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="./assets/css/reboot.css">
+    <link rel="stylesheet" href="./assets/IRANSans/css/fontiran.css">
+    <link rel="stylesheet" href="./assets/IRANSans/css/style.css">
+    <link rel="stylesheet" href="style.css">
+        <!-- Link Swiper's CSS -->
+        <link
+        rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.css"
+      />
+    <title>Viola Weblog</title>
+
+    <style>
+      html,
+      body {
+        position: relative;
+        height: 100%;
+      }
+
+      body {
+        background: #eee;
+        font-family: Helvetica Neue, Helvetica, Arial, sans-serif;
+        font-size: 14px;
+        color: #000;
+        margin: 0;
+        padding: 0;
+      }
+
+      .swiper {
+        width: 100%;
+        height: 100%;
+      }
+
+      .swiper-slide {
+        text-align: center;
+        font-size: 18px;
+        background: #fff;
+
+        /* Center slide text vertically */
+        display: -webkit-box;
+        display: -ms-flexbox;
+        display: -webkit-flex;
+        display: flex;
+        -webkit-box-pack: center;
+        -ms-flex-pack: center;
+        -webkit-justify-content: center;
+        justify-content: center;
+        -webkit-box-align: center;
+        -ms-flex-align: center;
+        -webkit-align-items: center;
+        align-items: center;
+      }
+
+      .swiper-slide img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+    </style>
+
+  </head>
+  <body>
+
+    <!-- Navbar -->
+    <div class="sticky-top bg-white p-2 shadow bg-opacity-75 custom-opacity">
+        <nav class=" container navbar navbar-expand-lg navbar-light">
+            <div class="container-fluid">
+              <a class="navbar-brand fs-4" href="#">وبلاگ ویولا</a>
+              <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarColor03" aria-controls="navbarColor03" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+              </button>
+              <div class="collapse navbar-collapse" id="navbarColor03">
+                <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                  <li class="nav-item">
+                    <a class="nav-link active" aria-current="page" href="#">خانه</a>
+                  </li>
+                  <li class="nav-item">
+                    <a class="nav-link" href="#navFeatures">مقالات</a>
+                  </li>
+                  <li class="nav-item">
+                    <a class="nav-link" href="#navBlog">آموزش</a>
+                  </li>
+                  <li class="nav-item">
+                    <a class="nav-link" href="#navTeam">اخبار ویولا</a>
+                  </li>
+                </ul>
+                <div class="d-flex justify-content-lg-end mx-1">
+                  <button type="button" class="btn btn-outline-primary" data-bs-toggle="modal" data-bs-target="#getStartedModal">
+                    حساب کاربری
+                  </button>
+                </div>
+                <div class="d-flex justify-content-lg-end">
+                  <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#getStartedModal">
+                    ویولا پیمنت
+                  </button>
+                </div>
+              </div>
+            </div>
+          </nav>
+    </div>
+
+    <!-- back to top -->
+    <a href="#" class="position-fixed rounded-circle p-1 custom-opacity " style="background:#805080;right:40px; bottom: 40px;">
+      <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" fill="white" class="bi bi-arrow-up" viewBox="0 0 16 16">
+        <path fill-rule="evenodd" d="M8 15a.5.5 0 0 0 .5-.5V2.707l3.146 3.147a.5.5 0 0 0 .708-.708l-4-4a.5.5 0 0 0-.708 0l-4 4a.5.5 0 1 0 .708.708L7.5 2.707V14.5a.5.5 0 0 0 .5.5z"/>
+      </svg>
+    </a>
+
+   <!-- Modal -->
+<div class="modal fade" id="getStartedModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="exampleModalLabel">Get Started Now!</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <form>
+          <div class="mb-3">
+            <label for="contactEmail" class="form-label">Enter Your Email For News</label>
+            <input type="email" class="form-control" id="contactEmail" placeholder="name@example.com">
+          </div>
+          <div class="text-center">
+          <button class="btn btn-primary" type="submit">Subscribe</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+    <!-- Header -->
+    <div class="py-4"  style="background-color:#ffffff">
+        <header class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <h2 class="display-4 mb-4">متن ساختگی <span class="text-warning">ویولا</span> پیمنت!</h2>
+                    <p class="lead text-muted mb-4">
+                      لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده از طراحان گرافیک است.
+                    </p>
+                    <div class="text-center text-md-start">
+                      <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#getStartedModal">
+                        شروع کنید
+                      </button>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <img src="./assets/img/header.png" alt="header png" class="img-fluid">
+                </div>
+            </div>
+        </header>
+    </div>
+
+    <!-- Features -->
+    <div class="py-4" id="navFeatures" style="background-color: #f8f8f9d2">
+      <section class="container mb-3">
+        <h2 class="display-5 text-center mt-5">موضوعات</h2>
+        <p class="text-center lead text-muted mb-5">برای مطالعه موضوعات کلیک کنید.</p>
+        <div class="row g-4 pb-3">
+          <div class="col-xl-3 col-md-6">
+            <div class="card text-center p-2">
+              <div class="card-body">
+                <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" fill="currentColor" class="bi bi-cpu mb-4 text-primary" viewBox="0 0 16 16">
+                  <path d="M5 0a.5.5 0 0 1 .5.5V2h1V.5a.5.5 0 0 1 1 0V2h1V.5a.5.5 0 0 1 1 0V2h1V.5a.5.5 0 0 1 1 0V2A2.5 2.5 0 0 1 14 4.5h1.5a.5.5 0 0 1 0 1H14v1h1.5a.5.5 0 0 1 0 1H14v1h1.5a.5.5 0 0 1 0 1H14v1h1.5a.5.5 0 0 1 0 1H14a2.5 2.5 0 0 1-2.5 2.5v1.5a.5.5 0 0 1-1 0V14h-1v1.5a.5.5 0 0 1-1 0V14h-1v1.5a.5.5 0 0 1-1 0V14h-1v1.5a.5.5 0 0 1-1 0V14A2.5 2.5 0 0 1 2 11.5H.5a.5.5 0 0 1 0-1H2v-1H.5a.5.5 0 0 1 0-1H2v-1H.5a.5.5 0 0 1 0-1H2v-1H.5a.5.5 0 0 1 0-1H2A2.5 2.5 0 0 1 4.5 2V.5A.5.5 0 0 1 5 0zm-.5 3A1.5 1.5 0 0 0 3 4.5v7A1.5 1.5 0 0 0 4.5 13h7a1.5 1.5 0 0 0 1.5-1.5v-7A1.5 1.5 0 0 0 11.5 3h-7zM5 6.5A1.5 1.5 0 0 1 6.5 5h3A1.5 1.5 0 0 1 11 6.5v3A1.5 1.5 0 0 1 9.5 11h-3A1.5 1.5 0 0 1 5 9.5v-3zM6.5 6a.5.5 0 0 0-.5.5v3a.5.5 0 0 0 .5.5h3a.5.5 0 0 0 .5-.5v-3a.5.5 0 0 0-.5-.5h-3z"/>
+                </svg>
+                <h5 class="card-title mb-2">عنوان 1</h5>
+                <p class="card-text lead text-muted">لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده از طراحان گرافیک است. </p>
+              </div>
+            </div>
+          </div> 
+          <div class="col-xl-3 col-md-6">
+            <div class="card text-center p-2">
+              <div class="card-body">
+                <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" fill="currentColor" class="bi bi-cpu mb-4 text-primary" viewBox="0 0 16 16">
+                  <path d="M0 11.5a.5.5 0 0 1 .5-.5h2a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1-.5-.5v-2zm4-3a.5.5 0 0 1 .5-.5h2a.5.5 0 0 1 .5.5v5a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1-.5-.5v-5zm4-3a.5.5 0 0 1 .5-.5h2a.5.5 0 0 1 .5.5v8a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1-.5-.5v-8zm4-3a.5.5 0 0 1 .5-.5h2a.5.5 0 0 1 .5.5v11a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1-.5-.5v-11z"/>
+                </svg>
+                <h5 class="card-title mb-2">عنوان 2</h5>
+                <p class="card-text lead text-muted">لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده از طراحان گرافیک است. </p>
+              </div>
+            </div>
+          </div> 
+          <div class="col-xl-3 col-md-6">
+            <div class="card text-center p-2">
+              <div class="card-body">
+                <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" fill="currentColor" class="bi bi-cpu mb-4 text-primary" viewBox="0 0 16 16">
+                  <path d="M4.5 5a.5.5 0 1 0 0-1 .5.5 0 0 0 0 1zM3 4.5a.5.5 0 1 1-1 0 .5.5 0 0 1 1 0z"/>
+                  <path d="M0 4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v1a2 2 0 0 1-2 2H8.5v3a1.5 1.5 0 0 1 1.5 1.5h5.5a.5.5 0 0 1 0 1H10A1.5 1.5 0 0 1 8.5 14h-1A1.5 1.5 0 0 1 6 12.5H.5a.5.5 0 0 1 0-1H6A1.5 1.5 0 0 1 7.5 10V7H2a2 2 0 0 1-2-2V4zm1 0v1a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V4a1 1 0 0 0-1-1H2a1 1 0 0 0-1 1zm6 7.5v1a.5.5 0 0 0 .5.5h1a.5.5 0 0 0 .5-.5v-1a.5.5 0 0 0-.5-.5h-1a.5.5 0 0 0-.5.5z"/>
+                </svg>              
+                </svg>
+                <h5 class="card-title mb-2">عنوان 3</h5>
+                <p class="card-text lead text-muted">لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده از طراحان گرافیک است. </p>
+              </div>
+            </div>
+          </div> 
+          <div class="col-xl-3 col-md-6">
+            <div class="card text-center p-2">
+              <div class="card-body">
+                <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" fill="currentColor" class="bi bi-cpu mb-4 text-primary" viewBox="0 0 16 16">
+                  <path d="M4.5 5a.5.5 0 1 0 0-1 .5.5 0 0 0 0 1zM3 4.5a.5.5 0 1 1-1 0 .5.5 0 0 1 1 0z"/>
+                  <path d="M0 4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v1a2 2 0 0 1-2 2H8.5v3a1.5 1.5 0 0 1 1.5 1.5h5.5a.5.5 0 0 1 0 1H10A1.5 1.5 0 0 1 8.5 14h-1A1.5 1.5 0 0 1 6 12.5H.5a.5.5 0 0 1 0-1H6A1.5 1.5 0 0 1 7.5 10V7H2a2 2 0 0 1-2-2V4zm1 0v1a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V4a1 1 0 0 0-1-1H2a1 1 0 0 0-1 1zm6 7.5v1a.5.5 0 0 0 .5.5h1a.5.5 0 0 0 .5-.5v-1a.5.5 0 0 0-.5-.5h-1a.5.5 0 0 0-.5.5z"/>
+                </svg>              
+                </svg>
+                <h5 class="card-title mb-2">عنوان 3</h5>
+                <p class="card-text lead text-muted">لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده از طراحان گرافیک است. </p>
+              </div>
+            </div>
+          </div> 
+      </section>
+    </div>
+
+    <!-- VueJs -->
+    <div class="py-4" style="background-color: #ffffff;" >
+      <section class="container text-centerd">
+          <div class="row align-items-center d-flex justify-content-center custom-headtitle " style="height: 250px;">
+              <div class="col-md-6 d-flex justify-content-center align-items-center custom-header px-4" style="width: max-content; height: 150px;border-left: 2px solid rgb(199, 198, 198); color: #7c3fee;font-size: 1.8rem;">
+                 لورم ایپسوم چیست؟
+              </div>
+              <div class="col-md-6">
+                 <p class="text-muted d-flex px-2 align-items-center">
+                  لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده از طراحان گرافیک است. چاپگرها و متون بلکه روزنامه و مجله در ستون و سطرآنچنان که لازم است و برای شرایط فعلی تکنولوژی مورد نیاز و کاربردهای متنوع با هدف بهبود ابزارهای کاربردی می باشد.
+                 </p>
+              </div>
+          </div>
+      </section>
+  </div>
+
+<!-- Posts -->
+<div class="py-4" id="navBlog" style="background-color: #f8f8f9d2;">
+  <main class="container">
+    <h2 class="text-center mt-5">مقالات اخیر</h2>
+    <p class="text-center lead text-muted mb-5">لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده از طراحان گرافیک است.</p>
+    <div class="row">
+          <!-- Swiper -->
+    <div class="swiper mySwiper">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide">
+         
+            <div class="card mb-3 shadow">
+              <img src="./assets/img/post1.jpg" class="card-img-top" alt="...">
+              <div class="card-body">
+                <h5 class="card-title">عنوان کارت</h5>
+                <p class="card-text">لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده از طراحان گرافیک است.</p>
+                <p class="card-text"><small class="text-muted">آخرین بروزرسانی 5 دقیقه پیش</small></p>
+                <a href="#" class="card-text">ادامه مطلب</a>
+              </div>
+            </div>        
+        
+        </div>
+        <div class="swiper-slide">
+         
+            <div class="card mb-3 shadow">
+              <img src="./assets/img/post3.jpg" class="card-img-top" alt="...">
+              <div class="card-body">
+                <h5 class="card-title">عنوان کارت</h5>
+                <p class="card-text">لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده از طراحان گرافیک است.</p>
+                <p class="card-text"><small class="text-muted">آخرین بروزرسانی 5 دقیقه پیش</small></p>
+                <a href="#" class="card-text">ادامه مطلب</a>
+              </div>
+            </div>        
+          
+        </div>
+        <div class="swiper-slide">
+         
+            <div class="card mb-3 shadow">
+              <img src="./assets/img/post3.jpg" class="card-img-top" alt="...">
+              <div class="card-body">
+                <h5 class="card-title">عنوان کارت</h5>
+                <p class="card-text">لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده از طراحان گرافیک است.</p>
+                <p class="card-text"><small class="text-muted">آخرین بروزرسانی 5 دقیقه پیش</small></p>
+                <a href="#" class="card-text">ادامه مطلب</a>
+              </div>
+            </div>        
+         
+        </div>
+      </div>
+      <div class="swiper-pagination" style="bottom: -5px;"></div>
+    </div>
+
+   
+
+
+    </div>
+  </main>
+</div>
+
+
+<!-- Contact -->
+<div class="py-4" id="navContact" style="background-color: #ffffff;">
+  <section class="container">
+    <h2 class="display-5 text-center mt-5">Contact</h2>
+    <p class="text-center lead text-muted mb-5">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Maxime esse, earum beatae culpa vel quos excepturi magni ab voluptates assumenda aperiam amet, in, inventore dignissimos quis modi perferendis corrupti facilis.</p>
+    <div class="row g-4">
+      <div class="col-md-6 text-center my-auto">
+          <img src="./assets/img/3.jpg" width="100%" alt="">
+      </div>
+      <div class="col-md-6">
+        <form action="" class="bg-primary p-4 rounded">
+          <div class="mb-3">
+            <label for="contactFullname" class="form-label">Full Name</label>
+            <input type="text" class="form-control" id="contactFullname" placeholder="EX: Alireza Karbalayi">
+          </div>
+          <div class="mb-3">
+            <label for="contactEmail" class="form-label">Email address</label>
+            <input type="email" class="form-control" id="contactEmail" placeholder="name@example.com">
+          </div>
+          <div class="mb-3">
+            <label for="contactComment" class="form-label">Your Comment</label>
+            <textarea class="form-control" id="contactComment" rows="3"></textarea>
+          </div>
+          <div class="text-center">
+          <button class="btn btn-primary" type="submit" style="margin-bottom: 78px;">Send</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- Footer -->
+<div class="py-4 bg-dark text-white">
+  <footer class="container">
+    <div class="row py-4">
+      <div class="col-md-3">
+        <h2 class="mb-4">Web Developers!</h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Laudantium magni saepe fugit perferendis autem. Neluptate perferendis.</p>
+      </div>
+      <div class="col-md-3">
+        <h3 class="border-start border-4 border-primary ps-3">Pages</h3>
+        <ul class="list-unstyled mt-3">
+          <li><a href="#" style="text-decoration: none; color: #ddd;">VueJs</a></li>
+          <li><a href="#" style="text-decoration: none; color: #ddd;">ReactJs</a></li>
+          <li><a href="#" style="text-decoration: none; color: #ddd;">Our Team</a></li>
+          <li><a href="#" style="text-decoration: none; color: #ddd;">Contact</a></li>
+        </ul>
+      </div>
+      <div class="col-md-3">
+        <h3 class="border-start border-4 border-primary ps-3">More</h3>
+        <ul class="list-unstyled mt-3">
+          <li><a href="#" style="text-decoration: none; color: #ddd;">VueJs</a></li>
+          <li><a href="#" style="text-decoration: none; color: #ddd;">ReactJs</a></li>
+          <li><a href="#" style="text-decoration: none; color: #ddd;">Our Team</a></li>
+          <li><a href="#" style="text-decoration: none; color: #ddd;">Contact</a></li>
+        </ul>
+      </div>
+      <div class="col-md-3">
+        <h3 class="border-start border-4 border-primary ps-3">Posts</h3>
+        <ul class="list-unstyled mt-3">
+          <li><a href="#" style="text-decoration: none; color: #ddd;">VueJs</a></li>
+          <li><a href="#" style="text-decoration: none; color: #ddd;">ReactJs</a></li>
+          <li><a href="#" style="text-decoration: none; color: #ddd;">Our Team</a></li>
+          <li><a href="#" style="text-decoration: none; color: #ddd;">Contact</a></li>
+        </ul>
+      </div>
+      <hr>
+      <div class="text-center">Designed & Developed By <a href="#">Alireza karbalayi</a></div>
+    </div>
+  </footer>
+</div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.js"></script>
+
+    <!-- Initialize Swiper -->
+    <script>
+      var swiper = new Swiper(".mySwiper", {
+        pagination: {
+          el: ".swiper-pagination",
+          clickable:true,
+        },
+        breakpoints: {
+          640: {
+            slidesPerView: 2,
+            spaceBetween: 20,
+          },
+          768: {
+            slidesPerView: 2,
+            spaceBetween: 30,
+          },
+          1024: {
+            slidesPerView: 3,
+            spaceBetween: 30,
+          },
+        }
+        }
+      );
+    </script>
+  </body>
+</html>

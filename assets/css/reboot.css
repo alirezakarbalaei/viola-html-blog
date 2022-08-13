@@ -1,0 +1,26 @@
+.btn-primary,
+.btn-primary:visited,
+.btn-primary:focus {
+    background: #9A79D7;
+    border-color: #9e84d0;
+}
+.btn-primary:hover,
+.btn-primary:active{
+    background: #9A79D7;
+    border-color: #7c3fee;
+}
+.btn-primary:focus{
+    box-shadow: 0 0 0 0.25rem #f2eef7;
+}
+.text-primary {
+    color: #6906df !important;
+}
+.bg-primary {
+    background: #f8f8f9d2 !important;
+}
+.bg-viola {
+    background: #9A79D7;
+}
+.border-primary {
+    border-color: #9A79D7 !important;
+}
