@@ -21,6 +21,21 @@
 .bg-viola {
     background: #9A79D7;
 }
+.text-viola {
+    color: #9A79D7;
+}
 .border-primary {
     border-color: #9A79D7 !important;
+}
+.btn-outline-viola {
+    border: 1px solid #9A79D7;
+}
+.text-viola {
+    color: #9A79D7;
+}
+.rounded {
+    border-radius: 10px !important;
+}
+.custom-btn-width {
+    min-width: 150px;
 }

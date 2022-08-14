@@ -69,12 +69,12 @@
 
   </head>
   <body>
-
+    <img class="background-img" src="./assets/img/background-image.jpg" alt="">
     <!-- Navbar -->
     <div class="sticky-top bg-white p-2 shadow bg-opacity-75 custom-opacity">
         <nav class=" container navbar navbar-expand-lg navbar-light">
             <div class="container-fluid">
-              <a class="navbar-brand fs-4" href="#">وبلاگ ویولا</a>
+              <a class="navbar-brand fs-4 logo-location" href="#">وبلاگ ویولا</a>
               <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarColor03" aria-controls="navbarColor03" aria-expanded="false" aria-label="Toggle navigation">
                 <span class="navbar-toggler-icon"></span>
               </button>
@@ -93,13 +93,13 @@
                     <a class="nav-link" href="#navTeam">اخبار ویولا</a>
                   </li>
                 </ul>
-                <div class="d-flex justify-content-lg-end mx-1">
-                  <button type="button" class="btn btn-outline-primary" data-bs-toggle="modal" data-bs-target="#getStartedModal">
+                <div class="d-flex justify-content-lg-end m-1">
+                  <button type="button" class="btn btn-outline-viola text-viola custom-btn-width" data-bs-toggle="modal" data-bs-target="#getStartedModal">
                     حساب کاربری
                   </button>
                 </div>
-                <div class="d-flex justify-content-lg-end">
-                  <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#getStartedModal">
+                <div class="d-flex justify-content-lg-end mx-1">
+                  <button type="button" class="btn btn-primary custom-btn-width" data-bs-toggle="modal" data-bs-target="#getStartedModal">
                     ویولا پیمنت
                   </button>
                 </div>
@@ -109,9 +109,9 @@
     </div>
 
     <!-- back to top -->
-    <a href="#" class="position-fixed rounded-circle p-1 custom-opacity " style="background:#805080;right:40px; bottom: 40px;">
-      <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" fill="white" class="bi bi-arrow-up" viewBox="0 0 16 16">
-        <path fill-rule="evenodd" d="M8 15a.5.5 0 0 0 .5-.5V2.707l3.146 3.147a.5.5 0 0 0 .708-.708l-4-4a.5.5 0 0 0-.708 0l-4 4a.5.5 0 1 0 .708.708L7.5 2.707V14.5a.5.5 0 0 0 .5.5z"/>
+    <a href="#" class="position-fixed rounded-circle p-1 custom-opacity" style="background:#805080;right:40px; bottom: 40px;z-index: 10;">
+      <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" fill="#f5f5f5" class="bi bi-caret-up" viewBox="0 0 16 16">
+        <path d="M3.204 11h9.592L8 5.519 3.204 11zm-.753-.659 4.796-5.48a1 1 0 0 1 1.506 0l4.796 5.48c.566.647.106 1.659-.753 1.659H3.204a1 1 0 0 1-.753-1.659z"/>
       </svg>
     </a>
 
@@ -140,11 +140,11 @@
 
 
     <!-- Header -->
-    <div class="py-4"  style="background-color:#ffffff">
+    <div class="py-4 partial-shadow-bottom"  style="background-color:#ffffff">
         <header class="container">
             <div class="row align-items-center">
                 <div class="col-md-6">
-                    <h2 class="display-4 mb-4">متن ساختگی <span class="text-warning">ویولا</span> پیمنت!</h2>
+                    <h2 class="display-4 mb-4">متن ساختگی <span class="text-viola">ویولا</span> پیمنت!</h2>
                     <p class="lead text-muted mb-4">
                       لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده از طراحان گرافیک است.
                     </p>
@@ -161,14 +161,42 @@
         </header>
     </div>
 
+    <!-- <header>
+      <div class="row">
+        <div class="col-md-12 heroMask">
+          <h1>Viola Weblog</h1>
+          <img src="./assets/img/texture.jpg" alt="" />
+        </div>
+      </div>
+      <div class="row">
+        <div class="col-md-12 heroContent">
+          <h2>وبلاگ ویولا</h2>
+          <p>
+            با مطالعه در وبلاگ ویولا می توانید از آخرین اخبار روز دنیا در زمینه
+            ... مطلع شوید!
+          </p>
+          <div class="text-center text-md-start">
+            <button
+              type="button"
+              class="btn btn-primary"
+              data-bs-toggle="modal"
+              data-bs-target="#getStartedModal"
+            >
+              شروع کنید
+            </button>
+          </div>
+        </div>
+      </div>
+    </header> -->
+
     <!-- Features -->
     <div class="py-4" id="navFeatures" style="background-color: #f8f8f9d2">
       <section class="container mb-3">
-        <h2 class="display-5 text-center mt-5">موضوعات</h2>
+        <h2 class="text-center mt-2">موضوعات</h2>
         <p class="text-center lead text-muted mb-5">برای مطالعه موضوعات کلیک کنید.</p>
         <div class="row g-4 pb-3">
           <div class="col-xl-3 col-md-6">
-            <div class="card text-center p-2">
+            <div class="card text-center p-2 position-relative overflow-hidden rounded">
               <div class="card-body">
                 <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" fill="currentColor" class="bi bi-cpu mb-4 text-primary" viewBox="0 0 16 16">
                   <path d="M5 0a.5.5 0 0 1 .5.5V2h1V.5a.5.5 0 0 1 1 0V2h1V.5a.5.5 0 0 1 1 0V2h1V.5a.5.5 0 0 1 1 0V2A2.5 2.5 0 0 1 14 4.5h1.5a.5.5 0 0 1 0 1H14v1h1.5a.5.5 0 0 1 0 1H14v1h1.5a.5.5 0 0 1 0 1H14v1h1.5a.5.5 0 0 1 0 1H14a2.5 2.5 0 0 1-2.5 2.5v1.5a.5.5 0 0 1-1 0V14h-1v1.5a.5.5 0 0 1-1 0V14h-1v1.5a.5.5 0 0 1-1 0V14h-1v1.5a.5.5 0 0 1-1 0V14A2.5 2.5 0 0 1 2 11.5H.5a.5.5 0 0 1 0-1H2v-1H.5a.5.5 0 0 1 0-1H2v-1H.5a.5.5 0 0 1 0-1H2v-1H.5a.5.5 0 0 1 0-1H2A2.5 2.5 0 0 1 4.5 2V.5A.5.5 0 0 1 5 0zm-.5 3A1.5 1.5 0 0 0 3 4.5v7A1.5 1.5 0 0 0 4.5 13h7a1.5 1.5 0 0 0 1.5-1.5v-7A1.5 1.5 0 0 0 11.5 3h-7zM5 6.5A1.5 1.5 0 0 1 6.5 5h3A1.5 1.5 0 0 1 11 6.5v3A1.5 1.5 0 0 1 9.5 11h-3A1.5 1.5 0 0 1 5 9.5v-3zM6.5 6a.5.5 0 0 0-.5.5v3a.5.5 0 0 0 .5.5h3a.5.5 0 0 0 .5-.5v-3a.5.5 0 0 0-.5-.5h-3z"/>
@@ -179,7 +207,7 @@
             </div>
           </div> 
           <div class="col-xl-3 col-md-6">
-            <div class="card text-center p-2">
+            <div class="card text-center p-2 position-relative overflow-hidden rounded">
               <div class="card-body">
                 <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" fill="currentColor" class="bi bi-cpu mb-4 text-primary" viewBox="0 0 16 16">
                   <path d="M0 11.5a.5.5 0 0 1 .5-.5h2a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1-.5-.5v-2zm4-3a.5.5 0 0 1 .5-.5h2a.5.5 0 0 1 .5.5v5a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1-.5-.5v-5zm4-3a.5.5 0 0 1 .5-.5h2a.5.5 0 0 1 .5.5v8a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1-.5-.5v-8zm4-3a.5.5 0 0 1 .5-.5h2a.5.5 0 0 1 .5.5v11a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1-.5-.5v-11z"/>
@@ -190,7 +218,7 @@
             </div>
           </div> 
           <div class="col-xl-3 col-md-6">
-            <div class="card text-center p-2">
+            <div class="card text-center p-2 position-relative overflow-hidden rounded">
               <div class="card-body">
                 <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" fill="currentColor" class="bi bi-cpu mb-4 text-primary" viewBox="0 0 16 16">
                   <path d="M4.5 5a.5.5 0 1 0 0-1 .5.5 0 0 0 0 1zM3 4.5a.5.5 0 1 1-1 0 .5.5 0 0 1 1 0z"/>
@@ -203,7 +231,7 @@
             </div>
           </div> 
           <div class="col-xl-3 col-md-6">
-            <div class="card text-center p-2">
+            <div class="card text-center p-2 position-relative overflow-hidden rounded">
               <div class="card-body">
                 <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" fill="currentColor" class="bi bi-cpu mb-4 text-primary" viewBox="0 0 16 16">
                   <path d="M4.5 5a.5.5 0 1 0 0-1 .5.5 0 0 0 0 1zM3 4.5a.5.5 0 1 1-1 0 .5.5 0 0 1 1 0z"/>
@@ -219,14 +247,14 @@
     </div>
 
     <!-- VueJs -->
-    <div class="py-4" style="background-color: #ffffff;" >
+    <div class="py-4 partial-shadow-top partial-shadow-bottom" style="background-color: #ffffff;" >
       <section class="container text-centerd">
           <div class="row align-items-center d-flex justify-content-center custom-headtitle " style="height: 250px;">
               <div class="col-md-6 d-flex justify-content-center align-items-center custom-header px-4" style="width: max-content; height: 150px;border-left: 2px solid rgb(199, 198, 198); color: #7c3fee;font-size: 1.8rem;">
                  لورم ایپسوم چیست؟
               </div>
               <div class="col-md-6">
-                 <p class="text-muted d-flex px-2 align-items-center">
+                 <p class="text-muted d-flex px-2 align-items-center" style="font-size: 1rem;">
                   لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده از طراحان گرافیک است. چاپگرها و متون بلکه روزنامه و مجله در ستون و سطرآنچنان که لازم است و برای شرایط فعلی تکنولوژی مورد نیاز و کاربردهای متنوع با هدف بهبود ابزارهای کاربردی می باشد.
                  </p>
               </div>
@@ -243,9 +271,9 @@
           <!-- Swiper -->
     <div class="swiper mySwiper">
       <div class="swiper-wrapper">
-        <div class="swiper-slide">
+        <div class="swiper-slide bg-transparent">
          
-            <div class="card mb-3 shadow">
+            <div class="card postCard mb-3 position-relative overflow-hidden rounded">
               <img src="./assets/img/post1.jpg" class="card-img-top" alt="...">
               <div class="card-body">
                 <h5 class="card-title">عنوان کارت</h5>
@@ -256,9 +284,9 @@
             </div>        
         
         </div>
-        <div class="swiper-slide">
+        <div class="swiper-slide bg-transparent">
          
-            <div class="card mb-3 shadow">
+            <div class="card postCard mb-3 position-relative overflow-hidden rounded">
               <img src="./assets/img/post3.jpg" class="card-img-top" alt="...">
               <div class="card-body">
                 <h5 class="card-title">عنوان کارت</h5>
@@ -269,9 +297,9 @@
             </div>        
           
         </div>
-        <div class="swiper-slide">
+        <div class="swiper-slide bg-transparent">
          
-            <div class="card mb-3 shadow">
+            <div class="card postCard mb-3 position-relative overflow-hidden rounded">
               <img src="./assets/img/post3.jpg" class="card-img-top" alt="...">
               <div class="card-body">
                 <h5 class="card-title">عنوان کارت</h5>
@@ -295,30 +323,30 @@
 
 
 <!-- Contact -->
-<div class="py-4" id="navContact" style="background-color: #ffffff;">
+<div class="py-4 partial-shadow-top" id="navContact" style="background-color: #ffffff;">
   <section class="container">
-    <h2 class="display-5 text-center mt-5">Contact</h2>
-    <p class="text-center lead text-muted mb-5">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Maxime esse, earum beatae culpa vel quos excepturi magni ab voluptates assumenda aperiam amet, in, inventore dignissimos quis modi perferendis corrupti facilis.</p>
+    <h2 class="text-center mt-3">پیشنهادات</h2>
+    <p class="text-center lead text-muted mb-5">نظرات و پیشنهادات خود را در ارتباط با تولید محتوای مورد علاقه خود با ما در میان بگذارید.</p>
     <div class="row g-4">
       <div class="col-md-6 text-center my-auto">
-          <img src="./assets/img/3.jpg" width="100%" alt="">
+          <img src="./assets/img/feedbacks.png" width="100%" alt="">
       </div>
       <div class="col-md-6">
         <form action="" class="bg-primary p-4 rounded">
           <div class="mb-3">
-            <label for="contactFullname" class="form-label">Full Name</label>
-            <input type="text" class="form-control" id="contactFullname" placeholder="EX: Alireza Karbalayi">
+            <label for="contactFullname" class="form-label">نام</label>
+            <input type="text" class="form-control" id="contactFullname">
           </div>
           <div class="mb-3">
-            <label for="contactEmail" class="form-label">Email address</label>
-            <input type="email" class="form-control" id="contactEmail" placeholder="name@example.com">
+            <label for="contactEmail" class="form-label">ایمیل</label>
+            <input type="email" class="form-control" id="contactEmail">
           </div>
           <div class="mb-3">
-            <label for="contactComment" class="form-label">Your Comment</label>
+            <label for="contactComment" class="form-label">توضیحات</label>
             <textarea class="form-control" id="contactComment" rows="3"></textarea>
           </div>
           <div class="text-center">
-          <button class="btn btn-primary" type="submit" style="margin-bottom: 78px;">Send</button>
+          <button class="btn btn-primary" type="submit" style="margin-bottom: 78px;">ارسال</button>
           </div>
         </form>
       </div>
@@ -327,38 +355,38 @@
 </div>
 
 <!-- Footer -->
-<div class="py-4 bg-dark text-white">
+<div class="py-4 bg-dark text-white partial-shadow-top-black">
   <footer class="container">
     <div class="row py-4">
       <div class="col-md-3">
-        <h2 class="mb-4">Web Developers!</h2>
-        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Laudantium magni saepe fugit perferendis autem. Neluptate perferendis.</p>
+        <h2 class="mb-4">وبلاگ ویولا</h2>
+        <p>لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده از طراحان گرافیک است.</p>
       </div>
       <div class="col-md-3">
-        <h3 class="border-start border-4 border-primary ps-3">Pages</h3>
+        <h3 class="border-start border-4 border-primary ps-3">مقالات</h3>
         <ul class="list-unstyled mt-3">
-          <li><a href="#" style="text-decoration: none; color: #ddd;">VueJs</a></li>
-          <li><a href="#" style="text-decoration: none; color: #ddd;">ReactJs</a></li>
-          <li><a href="#" style="text-decoration: none; color: #ddd;">Our Team</a></li>
-          <li><a href="#" style="text-decoration: none; color: #ddd;">Contact</a></li>
+          <li><a href="#" style="text-decoration: none; color: #ddd;">عنوان</a></li>
+          <li><a href="#" style="text-decoration: none; color: #ddd;">عنوان</a></li>
+          <li><a href="#" style="text-decoration: none; color: #ddd;">عنوان</a></li>
+          <li><a href="#" style="text-decoration: none; color: #ddd;">عنوان</a></li>
         </ul>
       </div>
       <div class="col-md-3">
-        <h3 class="border-start border-4 border-primary ps-3">More</h3>
+        <h3 class="border-start border-4 border-primary ps-3">آموزش</h3>
         <ul class="list-unstyled mt-3">
-          <li><a href="#" style="text-decoration: none; color: #ddd;">VueJs</a></li>
-          <li><a href="#" style="text-decoration: none; color: #ddd;">ReactJs</a></li>
-          <li><a href="#" style="text-decoration: none; color: #ddd;">Our Team</a></li>
-          <li><a href="#" style="text-decoration: none; color: #ddd;">Contact</a></li>
+          <li><a href="#" style="text-decoration: none; color: #ddd;">عنوان</a></li>
+          <li><a href="#" style="text-decoration: none; color: #ddd;">عنوان</a></li>
+          <li><a href="#" style="text-decoration: none; color: #ddd;">عنوان</a></li>
+          <li><a href="#" style="text-decoration: none; color: #ddd;">عنوان</a></li>
         </ul>
       </div>
       <div class="col-md-3">
-        <h3 class="border-start border-4 border-primary ps-3">Posts</h3>
+        <h3 class="border-start border-4 border-primary ps-3">اخبار</h3>
         <ul class="list-unstyled mt-3">
-          <li><a href="#" style="text-decoration: none; color: #ddd;">VueJs</a></li>
-          <li><a href="#" style="text-decoration: none; color: #ddd;">ReactJs</a></li>
-          <li><a href="#" style="text-decoration: none; color: #ddd;">Our Team</a></li>
-          <li><a href="#" style="text-decoration: none; color: #ddd;">Contact</a></li>
+          <li><a href="#" style="text-decoration: none; color: #ddd;">عنوان</a></li>
+          <li><a href="#" style="text-decoration: none; color: #ddd;">عنوان</a></li>
+          <li><a href="#" style="text-decoration: none; color: #ddd;">عنوان</a></li>
+          <li><a href="#" style="text-decoration: none; color: #ddd;">عنوان</a></li>
         </ul>
       </div>
       <hr>
