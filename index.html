@@ -69,9 +69,8 @@
 
   </head>
   <body>
-    <img class="background-img" src="./assets/img/background-image.jpg" alt="">
     <!-- Navbar -->
-    <div class="sticky-top bg-white p-2 shadow bg-opacity-75 custom-opacity">
+    <div id="nav" class="position-fixed bg-white p-2 bg-opacity-75 custom-opacity nav-shadow">
         <nav class=" container navbar navbar-expand-lg navbar-light">
             <div class="container-fluid">
               <a class="navbar-brand fs-4 logo-location" href="#">وبلاگ ویولا</a>
@@ -84,13 +83,16 @@
                     <a class="nav-link active" aria-current="page" href="#">خانه</a>
                   </li>
                   <li class="nav-item">
-                    <a class="nav-link" href="#navFeatures">مقالات</a>
+                    <a class="nav-link" href="#articles">مقالات</a>
                   </li>
                   <li class="nav-item">
-                    <a class="nav-link" href="#navBlog">آموزش</a>
+                    <a class="nav-link" href="#education">آموزش</a>
                   </li>
                   <li class="nav-item">
-                    <a class="nav-link" href="#navTeam">اخبار ویولا</a>
+                    <a class="nav-link" href="#magazines">مجلات</a>
+                  </li>
+                  <li class="nav-item">
+                    <a class="nav-link" href="#news">اخبار</a>
                   </li>
                 </ul>
                 <div class="d-flex justify-content-lg-end m-1">
@@ -142,61 +144,33 @@
     <!-- Header -->
     <div class="py-4 partial-shadow-bottom"  style="background-color:#ffffff">
         <header class="container">
-            <div class="row align-items-center">
+            <div class="row justify-content-center align-items-center">
                 <div class="col-md-6">
-                    <h2 class="display-4 mb-4">متن ساختگی <span class="text-viola">ویولا</span> پیمنت!</h2>
-                    <p class="lead text-muted mb-4">
+                    <h2 class="display-4 mb-4" style="font-weight: 600;">متن ساختگی</h2>
+                    <h2 class="display-4" style="font-weight: 600;"><span class="text-viola" style="font-weight: 600;">ویولا</span> پیمنت!</h2>
+                    <p class="lead text-muted mt-5 mb-4">
                       لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده از طراحان گرافیک است.
                     </p>
                     <div class="text-center text-md-start">
-                      <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#getStartedModal">
+                      <a type="button" class="btn btn-primary" href="#topics">
                         شروع کنید
-                      </button>
+                      </a>
                     </div>
                 </div>
-                <div class="col-md-6">
-                    <img src="./assets/img/header.png" alt="header png" class="img-fluid">
+                <div class="col-md-6 text-center mt-5">
+                    <img src="./assets/img/hero-image.png" width="100%" alt="header png" class="img-fluid">
                 </div>
             </div>
         </header>
     </div>
 
-    <!-- <header>
-      <div class="row">
-        <div class="col-md-12 heroMask">
-          <h1>Viola Weblog</h1>
-          <img src="./assets/img/texture.jpg" alt="" />
-        </div>
-      </div>
-      <div class="row">
-        <div class="col-md-12 heroContent">
-          <h2>وبلاگ ویولا</h2>
-          <p>
-            با مطالعه در وبلاگ ویولا می توانید از آخرین اخبار روز دنیا در زمینه
-            ... مطلع شوید!
-          </p>
-          <div class="text-center text-md-start">
-            <button
-              type="button"
-              class="btn btn-primary"
-              data-bs-toggle="modal"
-              data-bs-target="#getStartedModal"
-            >
-              شروع کنید
-            </button>
-          </div>
-        </div>
-      </div>
-    </header> -->
-
-    <!-- Features -->
-    <div class="py-4" id="navFeatures" style="background-color: #f8f8f9d2">
+    <div id="topics" class="py-4" id="navFeatures" style="background-color: #f8f8f9d2">
       <section class="container mb-3">
         <h2 class="text-center mt-2">موضوعات</h2>
         <p class="text-center lead text-muted mb-5">برای مطالعه موضوعات کلیک کنید.</p>
         <div class="row g-4 pb-3">
           <div class="col-xl-3 col-md-6">
-            <div class="card text-center p-2 position-relative overflow-hidden rounded">
+            <div class="topicCards card text-center p-2 position-relative overflow-hidden rounded">
               <div class="card-body">
                 <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" fill="currentColor" class="bi bi-cpu mb-4 text-primary" viewBox="0 0 16 16">
                   <path d="M5 0a.5.5 0 0 1 .5.5V2h1V.5a.5.5 0 0 1 1 0V2h1V.5a.5.5 0 0 1 1 0V2h1V.5a.5.5 0 0 1 1 0V2A2.5 2.5 0 0 1 14 4.5h1.5a.5.5 0 0 1 0 1H14v1h1.5a.5.5 0 0 1 0 1H14v1h1.5a.5.5 0 0 1 0 1H14v1h1.5a.5.5 0 0 1 0 1H14a2.5 2.5 0 0 1-2.5 2.5v1.5a.5.5 0 0 1-1 0V14h-1v1.5a.5.5 0 0 1-1 0V14h-1v1.5a.5.5 0 0 1-1 0V14h-1v1.5a.5.5 0 0 1-1 0V14A2.5 2.5 0 0 1 2 11.5H.5a.5.5 0 0 1 0-1H2v-1H.5a.5.5 0 0 1 0-1H2v-1H.5a.5.5 0 0 1 0-1H2v-1H.5a.5.5 0 0 1 0-1H2A2.5 2.5 0 0 1 4.5 2V.5A.5.5 0 0 1 5 0zm-.5 3A1.5 1.5 0 0 0 3 4.5v7A1.5 1.5 0 0 0 4.5 13h7a1.5 1.5 0 0 0 1.5-1.5v-7A1.5 1.5 0 0 0 11.5 3h-7zM5 6.5A1.5 1.5 0 0 1 6.5 5h3A1.5 1.5 0 0 1 11 6.5v3A1.5 1.5 0 0 1 9.5 11h-3A1.5 1.5 0 0 1 5 9.5v-3zM6.5 6a.5.5 0 0 0-.5.5v3a.5.5 0 0 0 .5.5h3a.5.5 0 0 0 .5-.5v-3a.5.5 0 0 0-.5-.5h-3z"/>
@@ -207,7 +181,7 @@
             </div>
           </div> 
           <div class="col-xl-3 col-md-6">
-            <div class="card text-center p-2 position-relative overflow-hidden rounded">
+            <div class="topicCards card text-center p-2 position-relative overflow-hidden rounded">
               <div class="card-body">
                 <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" fill="currentColor" class="bi bi-cpu mb-4 text-primary" viewBox="0 0 16 16">
                   <path d="M0 11.5a.5.5 0 0 1 .5-.5h2a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1-.5-.5v-2zm4-3a.5.5 0 0 1 .5-.5h2a.5.5 0 0 1 .5.5v5a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1-.5-.5v-5zm4-3a.5.5 0 0 1 .5-.5h2a.5.5 0 0 1 .5.5v8a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1-.5-.5v-8zm4-3a.5.5 0 0 1 .5-.5h2a.5.5 0 0 1 .5.5v11a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1-.5-.5v-11z"/>
@@ -218,7 +192,7 @@
             </div>
           </div> 
           <div class="col-xl-3 col-md-6">
-            <div class="card text-center p-2 position-relative overflow-hidden rounded">
+            <div class="topicCards card text-center p-2 position-relative overflow-hidden rounded">
               <div class="card-body">
                 <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" fill="currentColor" class="bi bi-cpu mb-4 text-primary" viewBox="0 0 16 16">
                   <path d="M4.5 5a.5.5 0 1 0 0-1 .5.5 0 0 0 0 1zM3 4.5a.5.5 0 1 1-1 0 .5.5 0 0 1 1 0z"/>
@@ -231,7 +205,7 @@
             </div>
           </div> 
           <div class="col-xl-3 col-md-6">
-            <div class="card text-center p-2 position-relative overflow-hidden rounded">
+            <div class="topicCards card text-center p-2 position-relative overflow-hidden rounded">
               <div class="card-body">
                 <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" fill="currentColor" class="bi bi-cpu mb-4 text-primary" viewBox="0 0 16 16">
                   <path d="M4.5 5a.5.5 0 1 0 0-1 .5.5 0 0 0 0 1zM3 4.5a.5.5 0 1 1-1 0 .5.5 0 0 1 1 0z"/>
@@ -246,7 +220,7 @@
       </section>
     </div>
 
-    <!-- VueJs -->
+    <!-- head and title section -->
     <div class="py-4 partial-shadow-top partial-shadow-bottom" style="background-color: #ffffff;" >
       <section class="container text-centerd">
           <div class="row align-items-center d-flex justify-content-center custom-headtitle " style="height: 250px;">
@@ -263,9 +237,186 @@
   </div>
 
 <!-- Posts -->
-<div class="py-4" id="navBlog" style="background-color: #f8f8f9d2;">
+<div class="py-4" id="articles" style="background-color: #f8f8f9d2;">
   <main class="container">
     <h2 class="text-center mt-5">مقالات اخیر</h2>
+    <p class="text-center lead text-muted mb-5">لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده از طراحان گرافیک است.</p>
+    <div class="row">
+          <!-- Swiper -->
+    <div class="swiper mySwiper">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide bg-transparent">
+         
+            <div class="card postCard mb-3 position-relative overflow-hidden rounded">
+              <img src="./assets/img/post1.jpg" class="card-img-top" alt="...">
+              <div class="card-body">
+                <h5 class="card-title">عنوان کارت</h5>
+                <p class="card-text">لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده از طراحان گرافیک است.</p>
+                <p class="card-text"><small class="text-muted">آخرین بروزرسانی 5 دقیقه پیش</small></p>
+                <a href="#" class="card-text">ادامه مطلب</a>
+              </div>
+            </div>        
+        
+        </div>
+        <div class="swiper-slide bg-transparent">
+         
+            <div class="card postCard mb-3 position-relative overflow-hidden rounded">
+              <img src="./assets/img/post3.jpg" class="card-img-top" alt="...">
+              <div class="card-body">
+                <h5 class="card-title">عنوان کارت</h5>
+                <p class="card-text">لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده از طراحان گرافیک است.</p>
+                <p class="card-text"><small class="text-muted">آخرین بروزرسانی 5 دقیقه پیش</small></p>
+                <a href="#" class="card-text">ادامه مطلب</a>
+              </div>
+            </div>        
+          
+        </div>
+        <div class="swiper-slide bg-transparent">
+         
+            <div class="card postCard mb-3 position-relative overflow-hidden rounded">
+              <img src="./assets/img/post3.jpg" class="card-img-top" alt="...">
+              <div class="card-body">
+                <h5 class="card-title">عنوان کارت</h5>
+                <p class="card-text">لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده از طراحان گرافیک است.</p>
+                <p class="card-text"><small class="text-muted">آخرین بروزرسانی 5 دقیقه پیش</small></p>
+                <a href="#" class="card-text">ادامه مطلب</a>
+              </div>
+            </div>        
+         
+        </div>
+      </div>
+      <div class="swiper-pagination" style="bottom: -5px;"></div>
+    </div>
+
+   
+
+
+    </div>
+  </main>
+</div>
+
+<!-- Posts -->
+<div class="py-4" id="education" style="background-color: #ffffff;">
+  <main class="container">
+    <h2 class="text-center mt-5">آموزش</h2>
+    <p class="text-center lead text-muted mb-5">لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده از طراحان گرافیک است.</p>
+    <div class="row">
+          <!-- Swiper -->
+    <div class="swiper mySwiper">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide bg-transparent">
+         
+            <div class="card postCard mb-3 position-relative overflow-hidden rounded">
+              <img src="./assets/img/post1.jpg" class="card-img-top" alt="...">
+              <div class="card-body">
+                <h5 class="card-title">عنوان کارت</h5>
+                <p class="card-text">لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده از طراحان گرافیک است.</p>
+                <p class="card-text"><small class="text-muted">آخرین بروزرسانی 5 دقیقه پیش</small></p>
+                <a href="#" class="card-text">ادامه مطلب</a>
+              </div>
+            </div>        
+        
+        </div>
+        <div class="swiper-slide bg-transparent">
+         
+            <div class="card postCard mb-3 position-relative overflow-hidden rounded">
+              <img src="./assets/img/post3.jpg" class="card-img-top" alt="...">
+              <div class="card-body">
+                <h5 class="card-title">عنوان کارت</h5>
+                <p class="card-text">لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده از طراحان گرافیک است.</p>
+                <p class="card-text"><small class="text-muted">آخرین بروزرسانی 5 دقیقه پیش</small></p>
+                <a href="#" class="card-text">ادامه مطلب</a>
+              </div>
+            </div>        
+          
+        </div>
+        <div class="swiper-slide bg-transparent">
+         
+            <div class="card postCard mb-3 position-relative overflow-hidden rounded">
+              <img src="./assets/img/post3.jpg" class="card-img-top" alt="...">
+              <div class="card-body">
+                <h5 class="card-title">عنوان کارت</h5>
+                <p class="card-text">لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده از طراحان گرافیک است.</p>
+                <p class="card-text"><small class="text-muted">آخرین بروزرسانی 5 دقیقه پیش</small></p>
+                <a href="#" class="card-text">ادامه مطلب</a>
+              </div>
+            </div>        
+         
+        </div>
+      </div>
+      <div class="swiper-pagination" style="bottom: -5px;"></div>
+    </div>
+
+   
+
+
+    </div>
+  </main>
+</div>
+
+<!-- Posts -->
+<div class="py-4" id="magazines" style="background-color: #f8f8f9d2;">
+  <main class="container">
+    <h2 class="text-center mt-5">مجلات</h2>
+    <p class="text-center lead text-muted mb-5">لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده از طراحان گرافیک است.</p>
+    <div class="row">
+          <!-- Swiper -->
+    <div class="swiper mySwiper">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide bg-transparent">
+         
+            <div class="card postCard mb-3 position-relative overflow-hidden rounded">
+              <img src="./assets/img/post1.jpg" class="card-img-top" alt="...">
+              <div class="card-body">
+                <h5 class="card-title">عنوان کارت</h5>
+                <p class="card-text">لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده از طراحان گرافیک است.</p>
+                <p class="card-text"><small class="text-muted">آخرین بروزرسانی 5 دقیقه پیش</small></p>
+                <a href="#" class="card-text">ادامه مطلب</a>
+              </div>
+            </div>        
+        
+        </div>
+        <div class="swiper-slide bg-transparent">
+         
+            <div class="card postCard mb-3 position-relative overflow-hidden rounded">
+              <img src="./assets/img/post3.jpg" class="card-img-top" alt="...">
+              <div class="card-body">
+                <h5 class="card-title">عنوان کارت</h5>
+                <p class="card-text">لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده از طراحان گرافیک است.</p>
+                <p class="card-text"><small class="text-muted">آخرین بروزرسانی 5 دقیقه پیش</small></p>
+                <a href="#" class="card-text">ادامه مطلب</a>
+              </div>
+            </div>        
+          
+        </div>
+        <div class="swiper-slide bg-transparent">
+         
+            <div class="card postCard mb-3 position-relative overflow-hidden rounded">
+              <img src="./assets/img/post3.jpg" class="card-img-top" alt="...">
+              <div class="card-body">
+                <h5 class="card-title">عنوان کارت</h5>
+                <p class="card-text">لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده از طراحان گرافیک است.</p>
+                <p class="card-text"><small class="text-muted">آخرین بروزرسانی 5 دقیقه پیش</small></p>
+                <a href="#" class="card-text">ادامه مطلب</a>
+              </div>
+            </div>        
+         
+        </div>
+      </div>
+      <div class="swiper-pagination" style="bottom: -5px;"></div>
+    </div>
+
+   
+
+
+    </div>
+  </main>
+</div>
+
+<!-- Posts -->
+<div class="py-4" id="news" style="background-color: #ffffff;">
+  <main class="container">
+    <h2 class="text-center mt-5">اخبار</h2>
     <p class="text-center lead text-muted mb-5">لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده از طراحان گرافیک است.</p>
     <div class="row">
           <!-- Swiper -->
@@ -328,9 +479,6 @@
     <h2 class="text-center mt-3">پیشنهادات</h2>
     <p class="text-center lead text-muted mb-5">نظرات و پیشنهادات خود را در ارتباط با تولید محتوای مورد علاقه خود با ما در میان بگذارید.</p>
     <div class="row g-4">
-      <div class="col-md-6 text-center my-auto">
-          <img src="./assets/img/feedbacks.png" width="100%" alt="">
-      </div>
       <div class="col-md-6">
         <form action="" class="bg-primary p-4 rounded">
           <div class="mb-3">
@@ -349,6 +497,9 @@
           <button class="btn btn-primary" type="submit" style="margin-bottom: 78px;">ارسال</button>
           </div>
         </form>
+      </div>
+      <div class="col-md-6 text-center my-auto">
+          <img src="./assets/img/feedbacks.png" width="100%" alt="feedback image">
       </div>
     </div>
   </section>
@@ -394,7 +545,7 @@
     </div>
   </footer>
 </div>
-
+    <script src="./assets/lib/sticky-nav.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
     <script src="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.js"></script>
 
