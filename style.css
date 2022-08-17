@@ -15,6 +15,12 @@ html[lang="fa"]{
   --text-black-700:#504e70;
   --skin-color:#9A79D7;
 }
+body {
+  color: rgb(84, 81, 81);
+}
+h1,h2,h3,h4,h5,h6{
+  color: rgb(84, 81, 81);
+}
 a {
     text-decoration: none;
     color: #9A79D7;
@@ -30,7 +36,7 @@ body {
   }
 
 .logo-location {
-    color:#333 !important;
+  color: rgb(84, 81, 81) !important;
     font-weight: 500;
 }
 #nav {
@@ -38,8 +44,11 @@ body {
   width: 100%;
   z-index: 100;
 }
+#nav li a {
+  color: #333;
+}
 .nav-shadow {
-  box-shadow: 0 1px 10px rgba(0, 0, 0, 0.125);
+  box-shadow: 0 1px 8px rgba(0, 0, 0, 0.099);
 }
 .background-img{
     position: fixed;
@@ -69,35 +78,6 @@ header {
     justify-content: center;
     align-items: center;
 }
-.heroMask {
-    text-align: center;
-  position: relative;
-  overflow: hidden;
-  background: #fff;
-  min-height: fit-content;
-}
-.heroMask h1 {
-    margin: 0;
-    font-size: 15rem !important;
-    text-transform: uppercase;
-    font-family: sans-serif;
-    font-style: italic;
-    font-weight: 600;
-}
-.mask h1 {
-    color: #333;
-    font-size: 19vw;
-  }
-  .heroMask img { 
-    position: absolute;
-    top: 0;
-    left: 0;
-    bottom: 0;
-    width: 100%;
-    height: calc(100%);
-    object-fit: cover;
-    mix-blend-mode: screen;
-  }
   .heroContent {
     display: flex;
     flex-direction: column;
@@ -172,305 +152,6 @@ header {
     width: 8px;
   }
   /* scrollbar codes ended */
-
-
-
-
-
-
-
-
-
-
-  /* wordpress aside code css started */
-.aside {
-    width: 270px;
-    background: var(--bg-black-100);
-    position: relative;
-    left: 0;
-    top: 0;
-    padding: 30px;
-    height: 100%;
-    border-right: 1px solid var(--bg-black-50);
-    display: flex;
-    justify-content: center;
-    align-items: start;
-    z-index: 10;
-    transition: all 0.3s ease;
-}
-
-.aside .logo {
-    position: absolute;
-    top: 50px;
-    font-size: 30px;
-    text-transform: capitalize;
-    font-family: 'Akira Expanded', sans-serif;
-}
-
-.aside .logo a {
-    color: var(--text-black-900);
-    font-weight: 700;
-    padding: 15px 20px;
-    font-size: 30px;
-    letter-spacing: 5px;
-    position: relative;
-}
-
-.aside .logo a span {
-    font-family: 'Clicker Script' , cursive;
-    font-size: 40px;
-}
-
-.aside .logo a::before {
-    content: '';
-    position: absolute;
-    width: 20px;
-    height: 20px;
-    border-bottom: 5px solid var(--skin-color);
-    border-left: 5px solid var(--skin-color);
-    bottom: 0;
-    left: 0;
-}
-
-.aside .logo a::after {
-    content: '';
-    position: absolute;
-    width: 20px;
-    height: 20px;
-    border-top: 5px solid var(--skin-color);
-    border-right: 5px solid var(--skin-color);
-    top: 0;
-    right: 0;
-}
-
-.aside .nav-toggler {
-    height: 40px;
-    width: 45px;
-    border: 1px solid var(--bg-black-50);
-    cursor: pointer;
-    position: fixed;
-    left: 300px;
-    top: 20px;
-    border-radius: 5px;
-    background: var(--bg-black-100);
-    display: none;
-    align-items: center;
-    justify-content: center;
-    transition: all 0.3s ease;
-}
-
-.aside .nav-toggler span {
-    height: 2px;
-    width: 18px;
-    background: var(--skin-color);
-    display: inline-block;
-    position: relative;
-}
-
-.aside .nav-toggler.open span {
-    background-color: transparent;
-}
-
-.aside .nav-toggler span::before {
-    content: '';
-    height: 2px;
-    width: 18px;
-    background: var(--skin-color);
-    position: absolute;
-    top: -6px;
-    left: 0;
-}
-
-.aside .nav-toggler.open span::before {
-    transform: rotate(45deg);
-    top: 0;
-}
-
-.aside .nav-toggler span::after {
-    content: '';
-    height: 2px;
-    width: 18px;
-    background: var(--skin-color);
-    position: absolute;
-    top: 6px;
-    left: 0;
-}
-
-.aside .nav-toggler.open span::after {
-    transform: rotate(-45deg);
-    top: 0;
-}
-
-.aside .nav {
-    margin-top: 50px;
-}
-
-.aside .nav li {
-    margin-bottom: 20px;
-    display: block;
-}
-
-.aside .nav li a {
-    font-size: 16px;
-    font-weight: 600;
-    display: block;
-    border-bottom: 1px solid var(--bg-black-50);
-    color: var(--text-black-900);
-    padding: 5px 15px;
-}
-
-.aside .nav li a.active {
-    color: var(--skin-color);
-}
-
-.aside .nav li a i {
-    margin-right: 15px;
-}
-
-/* search box styles in single post aside started */
-.search {
-  direction: ltr;
-  position: absolute;
-  top: 20px;
-  left: 50%;
-  width: 100%;
-  max-width: 400px;
-  height: 50px;
-  color: #333;
-  transform: translateX(-50%) translateY(-50%);
-}
-.search__toggle:checked ~ .search__field {
-  width: calc(100% - 80px);
-  border-width: 2px;
-}
-.search__toggle:checked ~ .search__field .search__input::placeholder {
-  opacity: 1;
-}
-.search__toggle:checked ~ .search__field .search__close {
-  left: -25px;
-}
-.search__toggle:checked ~ .search__field .search__button {
-  right: 5px;
-  width: 35px;
-  height: 35px;
-  border-radius: 50px;
-}
-.search__toggle:checked ~ .search__field .search__button--toggle {
-  display: none;
-}
-.search__toggle:checked ~ .search__field .search__button--submit {
-  display: flex;
-}
-.search__close {
-  position: relative;
-  top: 50%;
-  left: 0;
-  transform: translateX(-50%);
-  transition: 0.3s;
-}
-.search__close::before, .search__close::after {
-  position: absolute;
-  display: block;
-  content: "";
-  width: 15px;
-  height: 3px;
-  background-color: #9A79D7;
-}
-.search__close::before {
-  transform: rotate(45deg);
-}
-.search__close::after {
-  transform: rotate(-45deg);
-}
-.search__field {
-  position: absolute;
-  right: 0;
-  left: 50%;
-  width: 40px;
-  height: 45px;
-  border: 0px solid #9A79D7;
-  border-radius: 50px;
-  transform: translateX(-50%);
-  transform-origin: right;
-  transition: 0.3s;
-}
-.search__input {
-  position: absolute;
-  left: 0;
-  box-sizing: border-box;
-  width: calc(100% - 40px);
-  height: 100%;
-  padding: 5px 15px;
-  color: #333;
-  background-color: transparent;
-  border: 0;
-  outline: none;
-  font-family: "Roboto", sans-serif;
-  font-size: 16px;
-}
-.search__input::placeholder {
-  color: #9A79D7;
-  opacity: 0;
-  transition: 0.3s;
-  transition-delay: 0.3s;
-}
-.search__label {
-  cursor: pointer;
-}
-.search__button {
-  position: absolute;
-  top: 50%;
-  right: 0;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  width: 50px;
-  height: 50px;
-  background-color: #9A79D7;
-  border-radius: 5px;
-  transform: translateY(-50%);
-  cursor: pointer;
-  transition: 0.3s;
-}
-.search__button--submit {
-  display: none;
-  border: 0;
-}
-.search__icon {
-  position: relative;
-  width: 19px;
-  height: 19px;
-}
-.search__icon::before {
-  display: block;
-  content: "";
-  width: 12px;
-  height: 12px;
-  background-color: transparent;
-  border: 2px solid #fff;
-  border-radius: 50px;
-}
-.search__icon::after {
-  position: absolute;
-  right: 0;
-  bottom: 0;
-  display: block;
-  content: "";
-  width: 8px;
-  height: 2px;
-  background-color: #fff;
-  transform: rotate(45deg);
-  transform-origin: right;
-}
-/* search box styles in single post aside ended */
-
-  /* wordpress aside code css ended */
-
-
-
-
-
-
 
 
 

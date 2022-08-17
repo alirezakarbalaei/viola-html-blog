@@ -18,89 +18,143 @@
       rel="stylesheet"
       href="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.css"
     />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.2/css/brands.min.css" integrity="sha512-nS1/hdh2b0U8SeA8tlo7QblY6rY6C+MgkZIeRzJQQvMsFfMQFUKp+cgMN2Uuy+OtbQ4RoLMIlO2iF7bIEY3Oyg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+       html,
+      body {
+        position: relative;
+        height: 100%;
+      }
+
+      body {
+        background: #eee;
+        font-family: Helvetica Neue, Helvetica, Arial, sans-serif;
+        font-size: 14px;
+        color: #000;
+        margin: 0;
+        padding: 0;
+      }
+      .swiper {
+        width: 100%;
+        height: 100%;
+      }
+
+      .swiper-slide {
+        text-align: center;
+        font-size: 18px;
+        background: #fff;
+
+        /* Center slide text vertically */
+        display: -webkit-box;
+        display: -ms-flexbox;
+        display: -webkit-flex;
+        display: flex;
+        -webkit-box-pack: center;
+        -ms-flex-pack: center;
+        -webkit-justify-content: center;
+        justify-content: center;
+        -webkit-box-align: center;
+        -ms-flex-align: center;
+        -webkit-align-items: center;
+        align-items: center;
+      }
+
+      .swiper-slide img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+    </style>
     <title>Single posts</title>
   </head>
   <body>
-    <!-- Navbar -->
-    <div
-      id="nav"
-      class="position-fixed bg-white p-2 bg-opacity-75 custom-opacity nav-shadow"
-    >
-      <nav class="container navbar navbar-expand-lg navbar-light">
-        <div class="container-fluid">
-          <a class="navbar-brand fs-4 logo-location" href="#">وبلاگ ویولا</a>
-          <button
-            class="navbar-toggler"
-            type="button"
-            data-bs-toggle="collapse"
-            data-bs-target="#navbarColor03"
-            aria-controls="navbarColor03"
-            aria-expanded="false"
-            aria-label="Toggle navigation"
-          >
-            <span class="navbar-toggler-icon"></span>
-          </button>
-          <div class="collapse navbar-collapse" id="navbarColor03">
-            <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
-              <li class="nav-item">
-                <a class="nav-link active" aria-current="page" href="#">خانه</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="#articles">مقالات</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="#education">آموزش</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="#magazines">مجلات</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="#news">اخبار</a>
-              </li>
-            </ul>
-            <div class="d-flex justify-content-lg-end m-1">
-              <button
-                type="button"
-                class="btn btn-outline-viola text-viola custom-btn-width"
-                data-bs-toggle="modal"
-                data-bs-target="#getStartedModal"
-              >
-                حساب کاربری
-              </button>
-            </div>
-            <div class="d-flex justify-content-lg-end mx-1">
-              <button
-                type="button"
-                class="btn btn-primary custom-btn-width"
-                data-bs-toggle="modal"
-                data-bs-target="#getStartedModal"
-              >
-                ویولا پیمنت
-              </button>
+     <!-- Navbar -->
+     <div id="nav" class="position-fixed bg-white p-2 bg-opacity-75 opacity-25 nav-shadow">
+      <nav class=" container navbar navbar-expand-lg navbar-light">
+          <div class="container-fluid">
+            <a class="navbar-brand fs-4 logo-location" href="#">وبلاگ ویولا</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarColor03" aria-controls="navbarColor03" aria-expanded="false" aria-label="Toggle navigation">
+              <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarColor03">
+              <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                <li class="nav-item">
+                  <a class="nav-link" aria-current="page" href="#">خانه</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#articles">مقالات</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#education">آموزش</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#magazines">مجلات</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#news">اخبار</a>
+                </li>
+              </ul>
+              <div class="d-flex justify-content-lg-end m-1">
+                <button type="button" class="btn btn-outline-viola text-viola custom-btn-width" data-bs-toggle="modal" data-bs-target="#getStartedModal">
+                  حساب کاربری
+                </button>
+              </div>
+              <div class="d-flex justify-content-lg-end mx-1">
+                <button type="button" class="btn btn-primary custom-btn-width" data-bs-toggle="modal" data-bs-target="#getStartedModal">
+                  ویولا پیمنت
+                </button>
+              </div>
             </div>
           </div>
-        </div>
-      </nav>
-    </div>
+        </nav>
+  </div>
+
+        <!-- back to top -->
+        <a href="#" class="position-fixed rounded-circle p-1" style="background:#9a79d776;right:40px; bottom: 40px;z-index: 10;">
+          <svg  xmlns="http://www.w3.org/2000/svg" width="40" height="40" fill="#f5f5f5" class="bi bi-caret-up" viewBox="0 0 16 16">
+            <path d="M3.204 11h9.592L8 5.519 3.204 11zm-.753-.659 4.796-5.48a1 1 0 0 1 1.506 0l4.796 5.48c.566.647.106 1.659-.753 1.659H3.204a1 1 0 0 1-.753-1.659z"/>
+          </svg>
+        </a>
 
     <div
       class="container-fluid p-0 overflow-hidden"
       style="background-color: #ffffff"
     >
-      <!-- <div class="single-mask">
-        <img src="./assets/img/single-post.png" alt="single post image" />
-      </div> -->
-
-
       <div class="container">
         <div class="row" style="margin-top:150px">
           <div class="col-md-9 overflow-hidden">
-            <h3 class="">اینجا تیتر مطلب قرار میگیرد</h3>
-              <div class="p-5 d-flex justify-content-center overflow-hidden">
-                <img class="rounded shadow" src="./assets/img/singlepost1.png" width="100%" alt="">
+            <h3 class="border-end border-4 border-primary px-2">اینجا تیتر مطلب قرار میگیرد</h3>
+            <div class="d-flex justify-content-between px-2">
+              <div>
+                  خانه/اخبار/<p class="d-inline text-viola">موضوع</p>  
+                </div>
+             <div>
+               <p class="d-inline text-viola px-2">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M8 5.75C7.59 5.75 7.25 5.41 7.25 5V2C7.25 1.59 7.59 1.25 8 1.25C8.41 1.25 8.75 1.59 8.75 2V5C8.75 5.41 8.41 5.75 8 5.75Z" fill="#292D32"/>
+                  <path d="M16 5.75C15.59 5.75 15.25 5.41 15.25 5V2C15.25 1.59 15.59 1.25 16 1.25C16.41 1.25 16.75 1.59 16.75 2V5C16.75 5.41 16.41 5.75 16 5.75Z" fill="#292D32"/>
+                  <path d="M8.5 14.5001C8.37 14.5001 8.24 14.4701 8.12 14.4201C7.99 14.3701 7.89 14.3001 7.79 14.2101C7.61 14.0201 7.5 13.7701 7.5 13.5001C7.5 13.3701 7.53 13.2401 7.58 13.1201C7.63 13.0001 7.7 12.8901 7.79 12.7901C7.89 12.7001 7.99 12.6301 8.12 12.5801C8.48 12.4301 8.93 12.5101 9.21 12.7901C9.39 12.9801 9.5 13.2401 9.5 13.5001C9.5 13.5601 9.49 13.6301 9.48 13.7001C9.47 13.7601 9.45 13.8201 9.42 13.8801C9.4 13.9401 9.37 14.0001 9.33 14.0601C9.3 14.1101 9.25 14.1601 9.21 14.2101C9.02 14.3901 8.76 14.5001 8.5 14.5001Z" fill="#292D32"/>
+                  <path d="M12 14.4999C11.87 14.4999 11.74 14.4699 11.62 14.4199C11.49 14.3699 11.39 14.2999 11.29 14.2099C11.11 14.0199 11 13.7699 11 13.4999C11 13.3699 11.03 13.2399 11.08 13.1199C11.13 12.9999 11.2 12.8899 11.29 12.7899C11.39 12.6999 11.49 12.6299 11.62 12.5799C11.98 12.4199 12.43 12.5099 12.71 12.7899C12.89 12.9799 13 13.2399 13 13.4999C13 13.5599 12.99 13.6299 12.98 13.6999C12.97 13.7599 12.95 13.8199 12.92 13.8799C12.9 13.9399 12.87 13.9999 12.83 14.0599C12.8 14.1099 12.75 14.1599 12.71 14.2099C12.52 14.3899 12.26 14.4999 12 14.4999Z" fill="#292D32"/>
+                  <path d="M15.5 14.4999C15.37 14.4999 15.24 14.4699 15.12 14.4199C14.99 14.3699 14.89 14.2999 14.79 14.2099C14.75 14.1599 14.71 14.1099 14.67 14.0599C14.63 13.9999 14.6 13.9399 14.58 13.8799C14.55 13.8199 14.53 13.7599 14.52 13.6999C14.51 13.6299 14.5 13.5599 14.5 13.4999C14.5 13.2399 14.61 12.9799 14.79 12.7899C14.89 12.6999 14.99 12.6299 15.12 12.5799C15.49 12.4199 15.93 12.5099 16.21 12.7899C16.39 12.9799 16.5 13.2399 16.5 13.4999C16.5 13.5599 16.49 13.6299 16.48 13.6999C16.47 13.7599 16.45 13.8199 16.42 13.8799C16.4 13.9399 16.37 13.9999 16.33 14.0599C16.3 14.1099 16.25 14.1599 16.21 14.2099C16.02 14.3899 15.76 14.4999 15.5 14.4999Z" fill="#292D32"/>
+                  <path d="M8.5 17.9999C8.37 17.9999 8.24 17.97 8.12 17.92C8 17.87 7.89 17.7999 7.79 17.7099C7.61 17.5199 7.5 17.2599 7.5 16.9999C7.5 16.8699 7.53 16.7399 7.58 16.6199C7.63 16.4899 7.7 16.38 7.79 16.29C8.16 15.92 8.84 15.92 9.21 16.29C9.39 16.48 9.5 16.7399 9.5 16.9999C9.5 17.2599 9.39 17.5199 9.21 17.7099C9.02 17.8899 8.76 17.9999 8.5 17.9999Z" fill="#292D32"/>
+                  <path d="M12 17.9999C11.74 17.9999 11.48 17.8899 11.29 17.7099C11.11 17.5199 11 17.2599 11 16.9999C11 16.8699 11.03 16.7399 11.08 16.6199C11.13 16.4899 11.2 16.38 11.29 16.29C11.66 15.92 12.34 15.92 12.71 16.29C12.8 16.38 12.87 16.4899 12.92 16.6199C12.97 16.7399 13 16.8699 13 16.9999C13 17.2599 12.89 17.5199 12.71 17.7099C12.52 17.8899 12.26 17.9999 12 17.9999Z" fill="#292D32"/>
+                  <path d="M15.5 17.9999C15.24 17.9999 14.98 17.8899 14.79 17.7099C14.7 17.6199 14.63 17.5099 14.58 17.3799C14.53 17.2599 14.5 17.1299 14.5 16.9999C14.5 16.8699 14.53 16.7399 14.58 16.6199C14.63 16.4899 14.7 16.3799 14.79 16.2899C15.02 16.0599 15.37 15.9499 15.69 16.0199C15.76 16.0299 15.82 16.0499 15.88 16.0799C15.94 16.0999 16 16.1299 16.06 16.1699C16.11 16.1999 16.16 16.2499 16.21 16.2899C16.39 16.4799 16.5 16.7399 16.5 16.9999C16.5 17.2599 16.39 17.5199 16.21 17.7099C16.02 17.8899 15.76 17.9999 15.5 17.9999Z" fill="#292D32"/>
+                  <path d="M20.5 9.83984H3.5C3.09 9.83984 2.75 9.49984 2.75 9.08984C2.75 8.67984 3.09 8.33984 3.5 8.33984H20.5C20.91 8.33984 21.25 8.67984 21.25 9.08984C21.25 9.49984 20.91 9.83984 20.5 9.83984Z" fill="#292D32"/>
+                  <path d="M16 22.75H8C4.35 22.75 2.25 20.65 2.25 17V8.5C2.25 4.85 4.35 2.75 8 2.75H16C19.65 2.75 21.75 4.85 21.75 8.5V17C21.75 20.65 19.65 22.75 16 22.75ZM8 4.25C5.14 4.25 3.75 5.64 3.75 8.5V17C3.75 19.86 5.14 21.25 8 21.25H16C18.86 21.25 20.25 19.86 20.25 17V8.5C20.25 5.64 18.86 4.25 16 4.25H8Z" fill="#292D32"/>
+                  </svg>
+                  
+                تاریخ انتشار:
+              </p>
+               1401/2/3
+             </div>
+            </div>
+  
+              <div class="p-2 d-flex justify-content-center overflow-hidden">
+                <img class="rounded my-3" src="./assets/img/singlepost1.png" width="100%" alt="">
               </div>
             <p
-              class="text-right text-justify lead text-muted mb-5 content-fontSize"
+              class="text-right text-justify lead text-muted my-2 content-fontSize"
             >
               لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ، و با
               استفاده از طراحان گرافیک است، چاپگرها و متون بلکه روزنامه و مجله
@@ -115,144 +169,252 @@
               دنیای موجود طراحی اساسا مورد استفاده قرار گیرد.
             </p>
             <h3>اینجا تیتر مطلب قرار میگیرد</h3>
-            <p>
+            <p class="text-right text-justify lead text-muted mb-5 content-fontSize">
               لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ، و با استفاده از طراحان گرافیک است، چاپگرها و متون بلکه روزنامه و مجله در ستون و سطرآنچنان که لازم است، و برای شرایط فعلی تکنولوژی مورد نیاز، و کاربردهای متنوع با هدف بهبود ابزارهای کاربردی می باشد، کتابهای زیادی در شصت و سه درصد گذشته حال و آینده، شناخت فراوان جامعه و متخصصان را می طلبد، تا با نرم افزارها شناخت بیشتری را برای طراحان رایانه ای علی الخصوص طراحان خلاقی، و فرهنگ پیشرو در زبان فارسی ایجاد کرد، در این صورت می توان امید داشت که تمام و دشواری موجود در ارائه راهکارها، و شرایط سخت تایپ به پایان رسد و زمان مورد نیاز شامل حروفچینی دستاوردهای اصلی، و جوابگوی سوالات پیوسته اهل دنیای موجود طراحی اساسا مورد استفاده قرار گیرد.لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ، و با استفاده از طراحان گرافیک است، چاپگرها و متون بلکه روزنامه و مجله در ستون و سطرآنچنان که لازم است، و برای شرایط فعلی تکنولوژی مورد نیاز، و کاربردهای متنوع با هدف بهبود ابزارهای کاربردی می باشد، کتابهای زیادی در شصت و سه درصد گذشته حال و آینده، شناخت فراوان جامعه و متخصصان را می طلبد، تا با نرم افزارها شناخت بیشتری را برای طراحان رایانه ای علی الخصوص طراحان خلاقی، و فرهنگ پیشرو در زبان فارسی ایجاد کرد، در این صورت می توان امید داشت که تمام و دشواری موجود در ارائه راهکارها، و شرایط سخت تایپ به پایان رسد و زمان مورد نیاز شامل حروفچینی دستاوردهای اصلی، و جوابگوی سوالات پیوسته اهل دنیای موجود طراحی اساسا مورد استفاده قرار گیرد.لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ، و با استفاده از طراحان گرافیک است، چاپگرها و متون بلکه روزنامه و مجله در ستون و سطرآنچنان که لازم است، و برای شرایط فعلی تکنولوژی مورد نیاز، و کاربردهای متنوع با هدف بهبود ابزارهای کاربردی می باشد، کتابهای زیادی در شصت و سه درصد گذشته حال و آینده، شناخت فراوان جامعه و متخصصان را می طلبد، تا با نرم افزارها شناخت بیشتری را برای طراحان رایانه ای علی الخصوص طراحان خلاقی، و فرهنگ پیشرو در زبان فارسی ایجاد کرد، در این صورت می توان امید داشت که تمام و دشواری موجود در ارائه راهکارها، و شرایط سخت تایپ به پایان رسد و زمان مورد نیاز شامل حروفچینی دستاوردهای اصلی، و جوابگوی سوالات پیوسته اهل دنیای موجود طراحی اساسا مورد استفاده قرار گیرد.
             </p>
-            <h5>مطالب مرتبط:</h5>
+              <div class="row">
+                <div class="col-md-12 d-flex flex-column justify-content-center align-items-center p-4">
+                  <img src="./assets/img/user-profile.png" class="rounded-circle" width="120px" height="120px" alt="author">
+
+                  <h5 class="border-end border-4 border-primary px-2 mt-4">نویسنده: علیرضا</h5>
+                </div>
+              </div>
           </div>
-          <div class="col-md-3 d-flex flex-column align-items-center">
-                        <!-- ===== Aside Start ==== -->
-                        <div class="aside">
-                          <div class="logo">
-                              <a href="#">Viola</a>
-                          </div>
-                          <!-- search box in aside start -->
-                          <form class="search">
-                            <input type="checkbox" id="toggleSearch" class="search__toggle" hidden />
-                            <div class="search__field">
-                              <label for="toggleSearch" class="search__label">
-                                <span class="search__close"></span>
-                              </label>
-                              <input type="text" class="search__input text-center" placeholder="جستجو" />
-                              <label for="toggleSearch" class="search__label">
-                                <div class="search__button">
-                                  <div class="search__icon search__button--toggle"></div>
-                                </div>
-                                <button class="search__button search__button--submit">
-                                  <div class="search__icon"></div>
-                                </button>
-                              </label>
-                            </div>
-                          </form>
-                          <!-- search box in aside ended -->
-                          <div class="nav-toggler">
-                              <span></span>
-                          </div>
-                          <ul class="nav">
-                              <li><a href="#home" class="active"><i class="fa fa-home"></i> من نمونه</a></li>
-                              <li><a href="#about"><i class="fa fa-user"></i> من نمونه</a></li>
-                              <li><a href="#services"><i class="fa fa-list"></i> من نمونه</a></li>
-                              <li><a href="#portfolio"><i class="fa fa-briefcase"></i> من نمونه</a></li>
-                              <li><a href="#contact"><i class="fa fa-comments"></i> من نمونه</a></li>
-                          </ul>
-                      </div>
-                      <!-- ===== Aside End ==== -->
+          <div class="col-md-3 d-flex flex-column align-items-center nav-shadow rounded my-4" style="background-color:#ffffff">
+                      محل قرارگیری سایدبار دیفالت وردپرس
           </div>
         </div>
       </div>
-      <div class="container-fluid">
-        <div class="row">
-          <!-- articles -->
-          <div class="py-4" id="articles" style="background-color: #f8f8f9d2">
-            <main class="container">
-              <div class="row">
-                <!-- Swiper -->
-                <div class="swiper mySwiper">
-                  <div class="swiper-wrapper">
-                    <div class="swiper-slide bg-transparent">
-                      <div
-                        class="card postCard mb-3 position-relative overflow-hidden rounded"
-                      >
-                        <img
-                          src="./assets/img/post1.jpg"
-                          class="card-img-top"
-                          alt="..."
-                        />
-                        <div class="card-body">
-                          <h5 class="card-title">عنوان کارت</h5>
-                          <p class="card-text content-fontSize">
-                            لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از
-                            صنعت چاپ و با استفاده از طراحان گرافیک است.
-                          </p>
-                          <p class="card-text">
-                            <small class="text-muted"
-                              >آخرین بروزرسانی 5 دقیقه پیش</small
-                            >
-                          </p>
-                          <a href="#" class="card-text">ادامه مطلب</a>
+      <div class="container-fluid" style="background-color:#f8f8f9d2">
+        <div class="container pt-3">
+          <h5 class="border-end border-4 border-primary px-2 mt-4">مطالب مرتبط:</h5>
+          <div class="row">
+            <!-- articles -->
+            <div class="py-4" id="articles" style="background-color: #f8f8f9d2">
+              <main class="container">
+                <div class="row">
+                  <!-- Swiper -->
+                  <div class="swiper mySwiper">
+                    <div class="swiper-wrapper">
+                      <div class="swiper-slide bg-transparent">
+                        <div
+                          class="card postCard mb-3 position-relative overflow-hidden rounded"
+                        >
+                           <div style="height: 250px;" >
+                <img src="./assets/img/10.jpg" width="100%" class="img-thumbnail" alt="...">
+              </div>
+                          <div class="card-body">
+                            <h5 class="card-title">عنوان کارت</h5>
+                            <p class="card-text content-fontSize">
+                              لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از
+                              صنعت چاپ و با استفاده از طراحان گرافیک است.
+                            </p>
+                            <p class="card-text">
+                              <small class="text-muted"
+                                >آخرین بروزرسانی 5 دقیقه پیش</small
+                              >
+                            </p>
+                            <a href="#" class="card-text">ادامه مطلب</a>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="swiper-slide bg-transparent">
+                        <div
+                          class="card postCard mb-3 position-relative overflow-hidden rounded"
+                        >
+                        <div style="height: 250px;" >
+                          <img src="./assets/img/11.jpg" width="100%" class="img-thumbnail" alt="...">
+                        </div>
+                          <div class="card-body">
+                            <h5 class="card-title">عنوان کارت</h5>
+                            <p class="card-text content-fontSize">
+                              لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از
+                              صنعت چاپ و با استفاده از طراحان گرافیک است.
+                            </p>
+                            <p class="card-text">
+                              <small class="text-muted"
+                                >آخرین بروزرسانی 5 دقیقه پیش</small
+                              >
+                            </p>
+                            <a href="#" class="card-text">ادامه مطلب</a>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="swiper-slide bg-transparent">
+                        <div
+                          class="card postCard mb-3 position-relative overflow-hidden rounded"
+                        >
+                        <div style="height: 250px;" >
+                          <img src="./assets/img/12.jpg" width="100%" class="img-thumbnail" alt="...">
+                        </div>
+                          <div class="card-body">
+                            <h5 class="card-title">عنوان کارت</h5>
+                            <p class="card-text content-fontSize">
+                              لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از
+                              صنعت چاپ و با استفاده از طراحان گرافیک است.
+                            </p>
+                            <p class="card-text">
+                              <small class="text-muted"
+                                >آخرین بروزرسانی 5 دقیقه پیش</small
+                              >
+                            </p>
+                            <a href="#" class="card-text">ادامه مطلب</a>
+                          </div>
                         </div>
                       </div>
                     </div>
-                    <div class="swiper-slide bg-transparent">
-                      <div
-                        class="card postCard mb-3 position-relative overflow-hidden rounded"
-                      >
-                        <img
-                          src="./assets/img/post3.jpg"
-                          class="card-img-top"
-                          alt="..."
-                        />
-                        <div class="card-body">
-                          <h5 class="card-title">عنوان کارت</h5>
-                          <p class="card-text content-fontSize">
-                            لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از
-                            صنعت چاپ و با استفاده از طراحان گرافیک است.
+                    <div class="swiper-pagination" style="bottom: -5px"></div>
+                  </div>
+                </div>
+              </main>
+            </div>
+          </div>
+        </div>
+      </div>
+
+
+      <div class="container-fluid d-flex flex-column justify-content-center align-items-center mt-5" style="background-color: #ffffff;">
+          <div class="container">
+            <h5 class="border-end border-4 border-primary px-2 my-4">
+              <svg class="mx-1" width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path fill-rule="evenodd" clip-rule="evenodd" d="M7 2.5C4.23858 2.5 2 4.73858 2 7.5V13.5C2 16.2614 4.23858 18.5 7 18.5H8.58579L11.2929 21.2071C11.6834 21.5976 12.3166 21.5976 12.7071 21.2071L15.4142 18.5H17C19.7614 18.5 22 16.2614 22 13.5V7.5C22 4.73858 19.7614 2.5 17 2.5H7ZM4 7.5C4 5.84315 5.34315 4.5 7 4.5H17C18.6569 4.5 20 5.84315 20 7.5V13.5C20 15.1569 18.6569 16.5 17 16.5H7C5.34315 16.5 4 15.1569 4 13.5V7.5Z" fill="#152C70"/>
+                <path d="M7 7.5C6.44772 7.5 6 7.94772 6 8.5C6 9.05228 6.44772 9.5 7 9.5H15C15.5523 9.5 16 9.05228 16 8.5C16 7.94772 15.5523 7.5 15 7.5H7Z" fill="#4296FF"/>
+                <path d="M6 12.5C6 11.9477 6.44772 11.5 7 11.5H17C17.5523 11.5 18 11.9477 18 12.5C18 13.0523 17.5523 13.5 17 13.5H7C6.44772 13.5 6 13.0523 6 12.5Z" fill="#4296FF"/>
+                </svg>
+              ارسال دیدگاه:
+            </h5>
+            <div class="col-md-12">
+              <form action="" class="bg-primary p-4 rounded">
+                <div class="mb-3">
+                  <label for="contactFullname" class="form-label">نام</label>
+                  <input type="text" class="form-control" id="contactFullname">
+                </div>
+                <div class="mb-3">
+                  <label for="contactEmail" class="form-label">ایمیل</label>
+                  <input type="email" class="form-control" id="contactEmail">
+                </div>
+                <div class="mb-3">
+                  <label for="contactComment" class="form-label">توضیحات</label>
+                  <textarea class="form-control" id="contactComment" rows="3"></textarea>
+                </div>
+                <div class="text-center">
+                <button class="btn btn-primary" type="submit" style="margin-bottom: 78px;">فرستادن دیدگاه</button>
+                </div>
+              </form>
+            </div>
+          </div>
+        <section >
+          <div class="container my-5">
+            <div class="row d-flex justify-content-center">
+              <div class="col-md-12">
+            <h5 class="px-2 my-4">کامنت های اخیر</h5>
+                <div class="text-dark d-flex flex-column">
+                  <div class="card-body p-4 my-1 rounded nav-shadow">
+                    <p class="fw-light mb-4 pb-2">آخرین کامنت های کاربران</p>
+        
+                    <div class="d-flex flex-start">
+                      <img class="rounded-circle shadow-1-strong me-3 mx-4"
+                        src="https://mdbcdn.b-cdn.net/img/Photos/Avatars/img%20(23).webp" alt="avatar" width="60"
+                        height="60" />
+                      <div>
+                        <h6 class="fw-bold mb-1">Maggie Marsh</h6>
+                        <div class="d-flex align-items-center mb-3">
+                          <p class="mb-0">
+                            March 07, 2021
                           </p>
-                          <p class="card-text">
-                            <small class="text-muted"
-                              >آخرین بروزرسانی 5 دقیقه پیش</small
-                            >
-                          </p>
-                          <a href="#" class="card-text">ادامه مطلب</a>
+                          <a href="#!" class="link-muted"><i class="fas fa-pencil-alt ms-2"></i></a>
+                          <a href="#!" class="link-muted"><i class="fas fa-redo-alt ms-2"></i></a>
+                          <a href="#!" class="link-muted"><i class="fas fa-heart ms-2"></i></a>
                         </div>
-                      </div>
-                    </div>
-                    <div class="swiper-slide bg-transparent">
-                      <div
-                        class="card postCard mb-3 position-relative overflow-hidden rounded"
-                      >
-                        <img
-                          src="./assets/img/post3.jpg"
-                          class="card-img-top"
-                          alt="..."
-                        />
-                        <div class="card-body">
-                          <h5 class="card-title">عنوان کارت</h5>
-                          <p class="card-text content-fontSize">
-                            لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از
-                            صنعت چاپ و با استفاده از طراحان گرافیک است.
-                          </p>
-                          <p class="card-text">
-                            <small class="text-muted"
-                              >آخرین بروزرسانی 5 دقیقه پیش</small
-                            >
-                          </p>
-                          <a href="#" class="card-text">ادامه مطلب</a>
-                        </div>
+                        <p class="mb-0">
+                          لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده از طراحان گرافیک است.
+                        </p>
                       </div>
                     </div>
                   </div>
-                  <div class="swiper-pagination" style="bottom: -5px"></div>
+        
+        
+                  <div class="card-body p-4 my-1 rounded nav-shadow">
+                    <div class="d-flex flex-start">
+                      <img class="rounded-circle shadow-1-strong me-3 mx-4"
+                        src="https://mdbcdn.b-cdn.net/img/Photos/Avatars/img%20(26).webp" alt="avatar" width="60"
+                        height="60" />
+
+                      <div>
+                        <h6 class="fw-bold mb-1">Lara Stewart</h6>
+                        <div class="d-flex align-items-center mb-3">
+                          <p class="mb-0">
+                            March 15, 2021
+                          </p>
+                          <a href="#!" class="link-muted"><i class="fas fa-pencil-alt ms-2"></i></a>
+                          <a href="#!" class="text-success"><i class="fas fa-redo-alt ms-2"></i></a>
+                          <a href="#!" class="link-danger"><i class="fas fa-heart ms-2"></i></a>
+                        </div>
+                        <p class="mb-0">
+                          لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده از طراحان گرافیک است.
+
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+        
+                  <!-- single comment -->
+                  <div class="card-body p-4 my-1 rounded nav-shadow">
+                    <div class="d-flex flex-start">
+                      <img class="rounded-circle shadow-1-strong me-3 mx-4"
+                        src="https://mdbcdn.b-cdn.net/img/Photos/Avatars/img%20(33).webp" alt="avatar" width="60"
+                        height="60" />
+                      <div>
+                        <h6 class="fw-bold mb-1">Alexa Bennett</h6>
+                        <div class="d-flex align-items-center mb-3">
+                          <p class="mb-0">
+                            March 24, 2021
+                          </p>
+                          <a href="#!" class="link-muted"><i class="fas fa-pencil-alt ms-2"></i></a>
+                          <a href="#!" class="link-muted"><i class="fas fa-redo-alt ms-2"></i></a>
+                          <a href="#!" class="link-muted"><i class="fas fa-heart ms-2"></i></a>
+                        </div>
+                        <p class="mb-0">
+                          لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده از طراحان گرافیک است. چاپگرها و متون بلکه روزنامه و مجله در ستون و سطرآنچنان که لازم است و برای شرایط فعلی تکنولوژی مورد نیاز و کاربردهای متنوع با هدف بهبود ابزارهای کاربردی می باشد. کتابهای زیادی در شصت و سه درصد گذشته، حال و آینده شناخت فراوان جامعه و متخصصان را می طلبد تا با نرم افزارها شناخت بیشتری را برای طراحان رایانه ای علی الخصوص طراحان خلاقی و فرهنگ پیشرو در زبان فارسی ایجاد کرد. در این صورت می توان امید داشت که تمام و دشواری موجود در ارائه راهکارها و شرایط سخت تایپ به پایان رسد وزمان مورد نیاز شامل حروفچینی دستاوردهای اصلی و جوابگوی سوالات پیوسته اهل دنیای موجود طراحی اساسا مورد استفاده قرار گیرد.
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+        
+        <!-- single comment -->
+                  <div class="card-body p-4 my-1 rounded nav-shadow">
+                    <div class="d-flex flex-start">
+                      <img class="rounded-circle shadow-1-strong me-3 mx-4"
+                        src="https://mdbcdn.b-cdn.net/img/Photos/Avatars/img%20(24).webp" alt="avatar" width="60"
+                        height="60" />
+                      <div>
+                        <h6 class="fw-bold mb-1">Betty Walker</h6>
+                        <div class="d-flex align-items-center mb-3">
+                          <p class="mb-0">
+                            March 30, 2021
+                          </p>
+                          <a href="#!" class="link-muted"><i class="fas fa-pencil-alt ms-2"></i></a>
+                          <a href="#!" class="link-muted"><i class="fas fa-redo-alt ms-2"></i></a>
+                          <a href="#!" class="link-muted"><i class="fas fa-heart ms-2"></i></a>
+                        </div>
+                        <p class="mb-0">
+                          لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ، و با استفاده از طراحان گرافیک است، چاپگرها و متون بلکه روزنامه و مجله در ستون و سطرآنچنان که لازم است، و برای شرایط فعلی تکنولوژی مورد نیاز، و کاربردهای متنوع با هدف بهبود ابزارهای کاربردی می باشد، کتابهای زیادی در شصت و سه درصد گذشته حال و آینده، شناخت فراوان جامعه و متخصصان را می طلبد، تا با نرم افزارها شناخت بیشتری را برای طراحان رایانه ای علی الخصوص طراحان خلاقی، و فرهنگ پیشرو در زبان فارسی ایجاد کرد، در این صورت می توان امید داشت که تمام و دشواری موجود در ارائه راهکارها، و شرایط سخت تایپ به پایان رسد و زمان مورد نیاز شامل حروفچینی دستاوردهای اصلی، و جوابگوی سوالات پیوسته اهل دنیای موجود طراحی اساسا مورد استفاده قرار گیرد.
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+
                 </div>
               </div>
-            </main>
+            </div>
           </div>
-        </div>
+        </section>
       </div>
+
     </div>
 
     <!-- Footer -->
-    <div class="py-4 bg-dark text-white partial-shadow-top-black">
+    <div class="py-4 bg-dark text-white">
       <footer class="container">
         <div class="row py-4">
           <div class="col-md-3">
@@ -263,7 +425,7 @@
             </p>
           </div>
           <div class="col-md-3">
-            <h3 class="border-start border-4 border-primary ps-3">مقالات</h3>
+            <h3 class="border-end border-4 border-primary px-3">مقالات</h3>
             <ul class="list-unstyled mt-3">
               <li>
                 <a href="#" style="text-decoration: none; color: #ddd">عنوان</a>
@@ -280,7 +442,7 @@
             </ul>
           </div>
           <div class="col-md-3">
-            <h3 class="border-start border-4 border-primary ps-3">آموزش</h3>
+            <h3 class="border-end border-4 border-primary px-3">آموزش</h3>
             <ul class="list-unstyled mt-3">
               <li>
                 <a href="#" style="text-decoration: none; color: #ddd">عنوان</a>
@@ -297,7 +459,7 @@
             </ul>
           </div>
           <div class="col-md-3">
-            <h3 class="border-start border-4 border-primary ps-3">اخبار</h3>
+            <h3 class="border-end border-4 border-primary px-3">اخبار</h3>
             <ul class="list-unstyled mt-3">
               <li>
                 <a href="#" style="text-decoration: none; color: #ddd">عنوان</a>
@@ -315,7 +477,7 @@
           </div>
           <hr />
           <div class="text-center">
-            Designed & Developed By <a href="#">Alireza karbalayi</a>
+            تمامی حقوق این وبلاگ نزد <a href="#">ویولا</a> محفوظ است.
           </div>
         </div>
       </footer>
