@@ -154,7 +154,23 @@ header {
   /* scrollbar codes ended */
 
 
+.single-archive-post:nth-child(even) {
+  display: flex;
+  flex-direction: row-reverse;
+}
 
+.archive-card-img {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.archive-card-img img {
+    width: 100%;
+    height: 24vw;
+  min-height: 300px;
+    object-fit: cover;
+}
 
 
   @media only screen and (max-width:600px){

@@ -18,9 +18,15 @@
       rel="stylesheet"
       href="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.css"
     />
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.2/css/brands.min.css" integrity="sha512-nS1/hdh2b0U8SeA8tlo7QblY6rY6C+MgkZIeRzJQQvMsFfMQFUKp+cgMN2Uuy+OtbQ4RoLMIlO2iF7bIEY3Oyg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.2/css/brands.min.css"
+      integrity="sha512-nS1/hdh2b0U8SeA8tlo7QblY6rY6C+MgkZIeRzJQQvMsFfMQFUKp+cgMN2Uuy+OtbQ4RoLMIlO2iF7bIEY3Oyg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
     <style>
-       html,
+      html,
       body {
         position: relative;
         height: 100%;
@@ -69,65 +75,612 @@
     <title>Single posts</title>
   </head>
   <body>
-     <!-- Navbar -->
-     <div id="nav" class="position-fixed bg-white p-2 bg-opacity-75 opacity-25 nav-shadow">
-      <nav class=" container navbar navbar-expand-lg navbar-light">
-          <div class="container-fluid">
-            <a class="navbar-brand fs-4 logo-location" href="#">وبلاگ ویولا</a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarColor03" aria-controls="navbarColor03" aria-expanded="false" aria-label="Toggle navigation">
-              <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarColor03">
-              <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
-                <li class="nav-item">
-                  <a class="nav-link" aria-current="page" href="#">خانه</a>
-                </li>
-                <li class="nav-item">
-                  <a class="nav-link" href="#articles">مقالات</a>
-                </li>
-                <li class="nav-item">
-                  <a class="nav-link" href="#education">آموزش</a>
-                </li>
-                <li class="nav-item">
-                  <a class="nav-link" href="#magazines">مجلات</a>
-                </li>
-                <li class="nav-item">
-                  <a class="nav-link" href="#news">اخبار</a>
-                </li>
-              </ul>
-              <div class="d-flex justify-content-lg-end m-1">
-                <button type="button" class="btn btn-outline-viola text-viola custom-btn-width" data-bs-toggle="modal" data-bs-target="#getStartedModal">
-                  حساب کاربری
-                </button>
-              </div>
-              <div class="d-flex justify-content-lg-end mx-1">
-                <button type="button" class="btn btn-primary custom-btn-width" data-bs-toggle="modal" data-bs-target="#getStartedModal">
-                  ویولا پیمنت
-                </button>
-              </div>
+    <!-- Navbar -->
+    <div
+      id="nav"
+      class="position-fixed bg-white p-2 bg-opacity-75 opacity-25 nav-shadow"
+    >
+      <nav class="container navbar navbar-expand-lg navbar-light">
+        <div class="container-fluid">
+          <a class="navbar-brand fs-4 logo-location" href="#">وبلاگ ویولا</a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarColor03"
+            aria-controls="navbarColor03"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarColor03">
+            <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a class="nav-link" aria-current="page" href="#">خانه</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#articles">مقالات</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#education">آموزش</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#magazines">مجلات</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#news">اخبار</a>
+              </li>
+            </ul>
+            <div class="d-flex justify-content-lg-end m-1">
+              <button
+                type="button"
+                class="btn btn-outline-viola text-viola custom-btn-width"
+                data-bs-toggle="modal"
+                data-bs-target="#getStartedModal"
+              >
+                حساب کاربری
+              </button>
+            </div>
+            <div class="d-flex justify-content-lg-end mx-1">
+              <button
+                type="button"
+                class="btn btn-primary custom-btn-width"
+                data-bs-toggle="modal"
+                data-bs-target="#getStartedModal"
+              >
+                ویولا پیمنت
+              </button>
             </div>
           </div>
-        </nav>
-  </div>
+        </div>
+      </nav>
+    </div>
 
-        <!-- back to top -->
-        <a href="#" class="position-fixed rounded-circle p-1" style="background:#9a79d776;right:40px; bottom: 40px;z-index: 10;">
-          <svg  xmlns="http://www.w3.org/2000/svg" width="40" height="40" fill="#f5f5f5" class="bi bi-caret-up" viewBox="0 0 16 16">
-            <path d="M3.204 11h9.592L8 5.519 3.204 11zm-.753-.659 4.796-5.48a1 1 0 0 1 1.506 0l4.796 5.48c.566.647.106 1.659-.753 1.659H3.204a1 1 0 0 1-.753-1.659z"/>
-          </svg>
-            </a>
+    <!-- back to top -->
+    <a
+      href="#"
+      class="position-fixed rounded-circle p-1"
+      style="background: #9a79d776; right: 40px; bottom: 40px; z-index: 10"
+    >
+      <svg
+        xmlns="http://www.w3.org/2000/svg"
+        width="40"
+        height="40"
+        fill="#f5f5f5"
+        class="bi bi-caret-up"
+        viewBox="0 0 16 16"
+      >
+        <path
+          d="M3.204 11h9.592L8 5.519 3.204 11zm-.753-.659 4.796-5.48a1 1 0 0 1 1.506 0l4.796 5.48c.566.647.106 1.659-.753 1.659H3.204a1 1 0 0 1-.753-1.659z"
+        />
+      </svg>
+    </a>
 
-            <div class="container-fluid bg-success h-100 d-flex justify-content-center align-items-center">
-                <div class="row">
-                    <div class="col-sx-12 col-md-6 bg-warning d-flex justify-content-center" style="width: fit-content;">
-                        <img src="./assets/img/2.jpg" width="200px" alt="">
-                    </div>
-                    <div class="col-sx-12 col-md-6">
-                        لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با
-              استفاده از طراحان گرافیک است.
-                    </div>
-                </div>
+    <div
+      class="container-fluid border py-5 d-flex flex-column justify-content-center align-items-center"
+      style="background-color: #fff"
+    >
+      <div class="row w-75 pt-5 single-archive-post">
+        <div
+          class="col-sx-12 col-md-6 archive-card-img"
+        >
+       
+          <img
+            src="./assets/img/2.jpg"
+            class="img-fluid"
+            width="100%"
+            alt="post image"
+          />
+      
+        </div>
+        <div
+          class="col-sx-12 col-md-6 d-flex flex-column justify-content-center border-bottom"
+        >
+          <h3 class="border-end border-4 border-primary px-3 mt-3">عنوان پست</h3>
+
+          <div class="d-flex justify-content-between px-2">
+            <div>
+              <p class="d-inline">نویسنده: علی</p>
             </div>
+            <div>
+              <p class="d-inline text-viola px-1">تاریخ:</p>
+              1401/2/3
+            </div>
+          </div>
+          <p class="card-text content-fontSize mt-3">
+            لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با
+            استفاده از طراحان گرافیک است.
+          </p>
+          <div class="row d-flex justify-content-between mb-2">
+            <!-- share icons -->
+            <div
+              class="col-sm-12 col-sx-12 col-md-6 d-flex flex-row align-items-center"
+              style="gap: 7px; width: fit-content;"
+            >
+              <!-- linkedin icon -->
+              <a href="#">
+                <div style="width: 17px">
+                  <svg
+                    version="1.1"
+                    id="Capa_1"
+                    xmlns="http://www.w3.org/2000/svg"
+                    xmlns:xlink="http://www.w3.org/1999/xlink"
+                    x="0px"
+                    y="0px"
+                    viewBox="0 0 45.959 45.959"
+                    style="enable-background: new 0 0 45.959 45.959"
+                    xml:space="preserve"
+                  >
+                    <g>
+                      <g>
+                        <path
+                          d="M5.392,0.492C2.268,0.492,0,2.647,0,5.614c0,2.966,2.223,5.119,5.284,5.119c1.588,0,2.956-0.515,3.957-1.489
+			c0.96-0.935,1.489-2.224,1.488-3.653C10.659,2.589,8.464,0.492,5.392,0.492z M7.847,7.811C7.227,8.414,6.34,8.733,5.284,8.733
+			C3.351,8.733,2,7.451,2,5.614c0-1.867,1.363-3.122,3.392-3.122c1.983,0,3.293,1.235,3.338,3.123
+			C8.729,6.477,8.416,7.256,7.847,7.811z"
+                        />
+                        <path
+                          d="M0.959,45.467h8.988V12.422H0.959V45.467z M2.959,14.422h4.988v29.044H2.959V14.422z"
+                        />
+                        <path
+                          d="M33.648,12.422c-4.168,0-6.72,1.439-8.198,2.792l-0.281-2.792H15v33.044h9.959V28.099c0-0.748,0.303-2.301,0.493-2.711
+			c1.203-2.591,2.826-2.591,5.284-2.591c2.831,0,5.223,2.655,5.223,5.797v16.874h10v-18.67
+			C45.959,16.92,39.577,12.422,33.648,12.422z M43.959,43.467h-6V28.593c0-4.227-3.308-7.797-7.223-7.797
+			c-2.512,0-5.358,0-7.099,3.75c-0.359,0.775-0.679,2.632-0.679,3.553v15.368H17V14.422h6.36l0.408,4.044h1.639l0.293-0.473
+			c0.667-1.074,2.776-3.572,7.948-3.572c4.966,0,10.311,3.872,10.311,12.374V43.467z"
+                        />
+                      </g>
+                    </g>
+                    <g></g>
+                    <g></g>
+                    <g></g>
+                    <g></g>
+                    <g></g>
+                    <g></g>
+                    <g></g>
+                    <g></g>
+                    <g></g>
+                    <g></g>
+                    <g></g>
+                    <g></g>
+                    <g></g>
+                    <g></g>
+                    <g></g>
+                  </svg>
+                </div>
+              </a>
+              <!-- whatsapp icon -->
+              <a href="#">
+                <div style="width: 17px">
+                  <svg
+                    version="1.1"
+                    id="Capa_1"
+                    xmlns="http://www.w3.org/2000/svg"
+                    xmlns:xlink="http://www.w3.org/1999/xlink"
+                    x="0px"
+                    y="0px"
+                    viewBox="0 0 52 52"
+                    style="enable-background: new 0 0 52 52"
+                    xml:space="preserve"
+                  >
+                    <g>
+                      <g>
+                        <path
+                          d="M26,0C11.663,0,0,11.663,0,26c0,4.891,1.359,9.639,3.937,13.762C2.91,43.36,1.055,50.166,1.035,50.237
+                            c-0.096,0.352,0.007,0.728,0.27,0.981c0.263,0.253,0.643,0.343,0.989,0.237L12.6,48.285C16.637,50.717,21.26,52,26,52
+                            c14.337,0,26-11.663,26-26S40.337,0,26,0z M26,50c-4.519,0-8.921-1.263-12.731-3.651c-0.161-0.101-0.346-0.152-0.531-0.152
+                            c-0.099,0-0.198,0.015-0.294,0.044l-8.999,2.77c0.661-2.413,1.849-6.729,2.538-9.13c0.08-0.278,0.035-0.578-0.122-0.821
+                            C3.335,35.173,2,30.657,2,26C2,12.767,12.767,2,26,2s24,10.767,24,24S39.233,50,26,50z"
+                                              />
+                                              <path
+                                                d="M42.985,32.126c-1.846-1.025-3.418-2.053-4.565-2.803c-0.876-0.572-1.509-0.985-1.973-1.218
+                            c-1.297-0.647-2.28-0.19-2.654,0.188c-0.047,0.047-0.089,0.098-0.125,0.152c-1.347,2.021-3.106,3.954-3.621,4.058
+                            c-0.595-0.093-3.38-1.676-6.148-3.981c-2.826-2.355-4.604-4.61-4.865-6.146C20.847,20.51,21.5,19.336,21.5,18
+                            c0-1.377-3.212-7.126-3.793-7.707c-0.583-0.582-1.896-0.673-3.903-0.273c-0.193,0.039-0.371,0.134-0.511,0.273
+                            c-0.243,0.243-5.929,6.04-3.227,13.066c2.966,7.711,10.579,16.674,20.285,18.13c1.103,0.165,2.137,0.247,3.105,0.247
+                            c5.71,0,9.08-2.873,10.029-8.572C43.556,32.747,43.355,32.331,42.985,32.126z M30.648,39.511
+                            c-10.264-1.539-16.729-11.708-18.715-16.87c-1.97-5.12,1.663-9.685,2.575-10.717c0.742-0.126,1.523-0.179,1.849-0.128
+                            c0.681,0.947,3.039,5.402,3.143,6.204c0,0.525-0.171,1.256-2.207,3.293C17.105,21.48,17,21.734,17,22c0,5.236,11.044,12.5,13,12.5
+                            c1.701,0,3.919-2.859,5.182-4.722c0.073,0.003,0.196,0.028,0.371,0.116c0.36,0.181,0.984,0.588,1.773,1.104
+                            c1.042,0.681,2.426,1.585,4.06,2.522C40.644,37.09,38.57,40.701,30.648,39.511z"
+                        />
+                      </g>
+                    </g>
+                    <g></g>
+                    <g></g>
+                    <g></g>
+                    <g></g>
+                    <g></g>
+                    <g></g>
+                    <g></g>
+                    <g></g>
+                    <g></g>
+                    <g></g>
+                    <g></g>
+                    <g></g>
+                    <g></g>
+                    <g></g>
+                    <g></g>
+                  </svg>
+                </div>
+              </a>
+              <!-- telegram icon -->
+              <a href="#">
+                <div style="width: 17px">
+                  <svg
+                    width="24px"
+                    height="24px"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M13.5469 12.638C12.3375 13.7944 11.7213 14.6466 11.2687 15.205C11.9205 15.6009 16.6293 18.4898 18.9828 20C19.2621 13.9086 20.444 7.46193 21 5C16.4379 6.15736 7.09914 10.0761 3 11.8909L8.0431 13.7944C9.55894 12.7925 13.3725 10.4133 16.5 8.91181"
+                      stroke="black"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </div>
+              </a>
+            </div>
+            <!-- continue -->
+            <div
+              class="col-sm-12 col-sx-12 col-md-6 d-flex  align-items-center px-4" style="width: fit-content;"
+             >
+              <a href="#" class="card-text">ادامه مطلب</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="row w-75 pt-5 single-archive-post">
+        <div
+          class="col-sx-12 col-md-6 archive-card-img"
+        >
+  
+          <img
+            src="./assets/img/3.jpg"
+            class="img-fluid"
+            width="100%"
+            alt="post image"
+          />
+          
+        </div>
+        <div
+          class="col-sx-12 col-md-6 d-flex flex-column justify-content-center border-bottom"
+        >
+          <h3 class="border-end border-4 border-primary px-3 mt-3">عنوان پست</h3>
+
+          <div class="d-flex justify-content-between px-2">
+            <div>
+              <p class="d-inline">نویسنده: علی</p>
+            </div>
+            <div>
+              <p class="d-inline text-viola px-1">تاریخ:</p>
+              1401/2/3
+            </div>
+          </div>
+          <p class="card-text content-fontSize mt-3">
+            لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با
+            استفاده از طراحان گرافیک است.
+          </p>
+          <div class="row d-flex justify-content-between mb-2">
+            <!-- share icons -->
+            <div
+              class="col-sm-12 col-sx-12 col-md-6 d-flex flex-row align-items-center"
+              style="gap: 7px; width: fit-content;"
+            >
+              <!-- linkedin icon -->
+              <a href="#">
+                <div style="width: 17px">
+                  <svg
+                    version="1.1"
+                    id="Capa_1"
+                    xmlns="http://www.w3.org/2000/svg"
+                    xmlns:xlink="http://www.w3.org/1999/xlink"
+                    x="0px"
+                    y="0px"
+                    viewBox="0 0 45.959 45.959"
+                    style="enable-background: new 0 0 45.959 45.959"
+                    xml:space="preserve"
+                  >
+                    <g>
+                      <g>
+                        <path
+                          d="M5.392,0.492C2.268,0.492,0,2.647,0,5.614c0,2.966,2.223,5.119,5.284,5.119c1.588,0,2.956-0.515,3.957-1.489
+			c0.96-0.935,1.489-2.224,1.488-3.653C10.659,2.589,8.464,0.492,5.392,0.492z M7.847,7.811C7.227,8.414,6.34,8.733,5.284,8.733
+			C3.351,8.733,2,7.451,2,5.614c0-1.867,1.363-3.122,3.392-3.122c1.983,0,3.293,1.235,3.338,3.123
+			C8.729,6.477,8.416,7.256,7.847,7.811z"
+                        />
+                        <path
+                          d="M0.959,45.467h8.988V12.422H0.959V45.467z M2.959,14.422h4.988v29.044H2.959V14.422z"
+                        />
+                        <path
+                          d="M33.648,12.422c-4.168,0-6.72,1.439-8.198,2.792l-0.281-2.792H15v33.044h9.959V28.099c0-0.748,0.303-2.301,0.493-2.711
+			c1.203-2.591,2.826-2.591,5.284-2.591c2.831,0,5.223,2.655,5.223,5.797v16.874h10v-18.67
+			C45.959,16.92,39.577,12.422,33.648,12.422z M43.959,43.467h-6V28.593c0-4.227-3.308-7.797-7.223-7.797
+			c-2.512,0-5.358,0-7.099,3.75c-0.359,0.775-0.679,2.632-0.679,3.553v15.368H17V14.422h6.36l0.408,4.044h1.639l0.293-0.473
+			c0.667-1.074,2.776-3.572,7.948-3.572c4.966,0,10.311,3.872,10.311,12.374V43.467z"
+                        />
+                      </g>
+                    </g>
+                    <g></g>
+                    <g></g>
+                    <g></g>
+                    <g></g>
+                    <g></g>
+                    <g></g>
+                    <g></g>
+                    <g></g>
+                    <g></g>
+                    <g></g>
+                    <g></g>
+                    <g></g>
+                    <g></g>
+                    <g></g>
+                    <g></g>
+                  </svg>
+                </div>
+              </a>
+              <!-- whatsapp icon -->
+              <a href="#">
+                <div style="width: 17px">
+                  <svg
+                    version="1.1"
+                    id="Capa_1"
+                    xmlns="http://www.w3.org/2000/svg"
+                    xmlns:xlink="http://www.w3.org/1999/xlink"
+                    x="0px"
+                    y="0px"
+                    viewBox="0 0 52 52"
+                    style="enable-background: new 0 0 52 52"
+                    xml:space="preserve"
+                  >
+                    <g>
+                      <g>
+                        <path
+                          d="M26,0C11.663,0,0,11.663,0,26c0,4.891,1.359,9.639,3.937,13.762C2.91,43.36,1.055,50.166,1.035,50.237
+                            c-0.096,0.352,0.007,0.728,0.27,0.981c0.263,0.253,0.643,0.343,0.989,0.237L12.6,48.285C16.637,50.717,21.26,52,26,52
+                            c14.337,0,26-11.663,26-26S40.337,0,26,0z M26,50c-4.519,0-8.921-1.263-12.731-3.651c-0.161-0.101-0.346-0.152-0.531-0.152
+                            c-0.099,0-0.198,0.015-0.294,0.044l-8.999,2.77c0.661-2.413,1.849-6.729,2.538-9.13c0.08-0.278,0.035-0.578-0.122-0.821
+                            C3.335,35.173,2,30.657,2,26C2,12.767,12.767,2,26,2s24,10.767,24,24S39.233,50,26,50z"
+                                              />
+                                              <path
+                                                d="M42.985,32.126c-1.846-1.025-3.418-2.053-4.565-2.803c-0.876-0.572-1.509-0.985-1.973-1.218
+                            c-1.297-0.647-2.28-0.19-2.654,0.188c-0.047,0.047-0.089,0.098-0.125,0.152c-1.347,2.021-3.106,3.954-3.621,4.058
+                            c-0.595-0.093-3.38-1.676-6.148-3.981c-2.826-2.355-4.604-4.61-4.865-6.146C20.847,20.51,21.5,19.336,21.5,18
+                            c0-1.377-3.212-7.126-3.793-7.707c-0.583-0.582-1.896-0.673-3.903-0.273c-0.193,0.039-0.371,0.134-0.511,0.273
+                            c-0.243,0.243-5.929,6.04-3.227,13.066c2.966,7.711,10.579,16.674,20.285,18.13c1.103,0.165,2.137,0.247,3.105,0.247
+                            c5.71,0,9.08-2.873,10.029-8.572C43.556,32.747,43.355,32.331,42.985,32.126z M30.648,39.511
+                            c-10.264-1.539-16.729-11.708-18.715-16.87c-1.97-5.12,1.663-9.685,2.575-10.717c0.742-0.126,1.523-0.179,1.849-0.128
+                            c0.681,0.947,3.039,5.402,3.143,6.204c0,0.525-0.171,1.256-2.207,3.293C17.105,21.48,17,21.734,17,22c0,5.236,11.044,12.5,13,12.5
+                            c1.701,0,3.919-2.859,5.182-4.722c0.073,0.003,0.196,0.028,0.371,0.116c0.36,0.181,0.984,0.588,1.773,1.104
+                            c1.042,0.681,2.426,1.585,4.06,2.522C40.644,37.09,38.57,40.701,30.648,39.511z"
+                        />
+                      </g>
+                    </g>
+                    <g></g>
+                    <g></g>
+                    <g></g>
+                    <g></g>
+                    <g></g>
+                    <g></g>
+                    <g></g>
+                    <g></g>
+                    <g></g>
+                    <g></g>
+                    <g></g>
+                    <g></g>
+                    <g></g>
+                    <g></g>
+                    <g></g>
+                  </svg>
+                </div>
+              </a>
+              <!-- telegram icon -->
+              <a href="#">
+                <div style="width: 17px">
+                  <svg
+                    width="24px"
+                    height="24px"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M13.5469 12.638C12.3375 13.7944 11.7213 14.6466 11.2687 15.205C11.9205 15.6009 16.6293 18.4898 18.9828 20C19.2621 13.9086 20.444 7.46193 21 5C16.4379 6.15736 7.09914 10.0761 3 11.8909L8.0431 13.7944C9.55894 12.7925 13.3725 10.4133 16.5 8.91181"
+                      stroke="black"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </div>
+              </a>
+            </div>
+            <!-- continue -->
+            <div
+              class="col-sm-12 col-sx-12 col-md-6 d-flex  align-items-center px-4" style="width: fit-content;"
+             >
+              <a href="#" class="card-text">ادامه مطلب</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="row w-75 pt-5 single-archive-post">
+        <div
+          class="col-sx-12 col-md-6 archive-card-img"
+        >
+          <img
+            src="./assets/img/11.jpg"
+            class="img-fluid"
+            width="100%"
+            alt="post image"
+          />
+        </div>
+        <div
+          class="col-sx-12 col-md-6 d-flex flex-column justify-content-center border-bottom"
+        >
+          <h3 class="border-end border-4 border-primary px-3 mt-3">عنوان پست</h3>
+
+          <div class="d-flex justify-content-between px-2">
+            <div>
+              <p class="d-inline">نویسنده: علی</p>
+            </div>
+            <div>
+              <p class="d-inline text-viola px-1">تاریخ:</p>
+              1401/2/3
+            </div>
+          </div>
+          <p class="card-text content-fontSize mt-3">
+            لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با
+            استفاده از طراحان گرافیک است.
+          </p>
+          <div class="row d-flex justify-content-between mb-2">
+            <!-- share icons -->
+            <div
+              class="col-sm-12 col-sx-12 col-md-6 d-flex flex-row align-items-center"
+              style="gap: 7px; width: fit-content;"
+            >
+              <!-- linkedin icon -->
+              <a href="#">
+                <div style="width: 17px">
+                  <svg
+                    version="1.1"
+                    id="Capa_1"
+                    xmlns="http://www.w3.org/2000/svg"
+                    xmlns:xlink="http://www.w3.org/1999/xlink"
+                    x="0px"
+                    y="0px"
+                    viewBox="0 0 45.959 45.959"
+                    style="enable-background: new 0 0 45.959 45.959"
+                    xml:space="preserve"
+                  >
+                    <g>
+                      <g>
+                        <path
+                          d="M5.392,0.492C2.268,0.492,0,2.647,0,5.614c0,2.966,2.223,5.119,5.284,5.119c1.588,0,2.956-0.515,3.957-1.489
+			c0.96-0.935,1.489-2.224,1.488-3.653C10.659,2.589,8.464,0.492,5.392,0.492z M7.847,7.811C7.227,8.414,6.34,8.733,5.284,8.733
+			C3.351,8.733,2,7.451,2,5.614c0-1.867,1.363-3.122,3.392-3.122c1.983,0,3.293,1.235,3.338,3.123
+			C8.729,6.477,8.416,7.256,7.847,7.811z"
+                        />
+                        <path
+                          d="M0.959,45.467h8.988V12.422H0.959V45.467z M2.959,14.422h4.988v29.044H2.959V14.422z"
+                        />
+                        <path
+                          d="M33.648,12.422c-4.168,0-6.72,1.439-8.198,2.792l-0.281-2.792H15v33.044h9.959V28.099c0-0.748,0.303-2.301,0.493-2.711
+			c1.203-2.591,2.826-2.591,5.284-2.591c2.831,0,5.223,2.655,5.223,5.797v16.874h10v-18.67
+			C45.959,16.92,39.577,12.422,33.648,12.422z M43.959,43.467h-6V28.593c0-4.227-3.308-7.797-7.223-7.797
+			c-2.512,0-5.358,0-7.099,3.75c-0.359,0.775-0.679,2.632-0.679,3.553v15.368H17V14.422h6.36l0.408,4.044h1.639l0.293-0.473
+			c0.667-1.074,2.776-3.572,7.948-3.572c4.966,0,10.311,3.872,10.311,12.374V43.467z"
+                        />
+                      </g>
+                    </g>
+                    <g></g>
+                    <g></g>
+                    <g></g>
+                    <g></g>
+                    <g></g>
+                    <g></g>
+                    <g></g>
+                    <g></g>
+                    <g></g>
+                    <g></g>
+                    <g></g>
+                    <g></g>
+                    <g></g>
+                    <g></g>
+                    <g></g>
+                  </svg>
+                </div>
+              </a>
+              <!-- whatsapp icon -->
+              <a href="#">
+                <div style="width: 17px">
+                  <svg
+                    version="1.1"
+                    id="Capa_1"
+                    xmlns="http://www.w3.org/2000/svg"
+                    xmlns:xlink="http://www.w3.org/1999/xlink"
+                    x="0px"
+                    y="0px"
+                    viewBox="0 0 52 52"
+                    style="enable-background: new 0 0 52 52"
+                    xml:space="preserve"
+                  >
+                    <g>
+                      <g>
+                        <path
+                          d="M26,0C11.663,0,0,11.663,0,26c0,4.891,1.359,9.639,3.937,13.762C2.91,43.36,1.055,50.166,1.035,50.237
+                            c-0.096,0.352,0.007,0.728,0.27,0.981c0.263,0.253,0.643,0.343,0.989,0.237L12.6,48.285C16.637,50.717,21.26,52,26,52
+                            c14.337,0,26-11.663,26-26S40.337,0,26,0z M26,50c-4.519,0-8.921-1.263-12.731-3.651c-0.161-0.101-0.346-0.152-0.531-0.152
+                            c-0.099,0-0.198,0.015-0.294,0.044l-8.999,2.77c0.661-2.413,1.849-6.729,2.538-9.13c0.08-0.278,0.035-0.578-0.122-0.821
+                            C3.335,35.173,2,30.657,2,26C2,12.767,12.767,2,26,2s24,10.767,24,24S39.233,50,26,50z"
+                                              />
+                                              <path
+                                                d="M42.985,32.126c-1.846-1.025-3.418-2.053-4.565-2.803c-0.876-0.572-1.509-0.985-1.973-1.218
+                            c-1.297-0.647-2.28-0.19-2.654,0.188c-0.047,0.047-0.089,0.098-0.125,0.152c-1.347,2.021-3.106,3.954-3.621,4.058
+                            c-0.595-0.093-3.38-1.676-6.148-3.981c-2.826-2.355-4.604-4.61-4.865-6.146C20.847,20.51,21.5,19.336,21.5,18
+                            c0-1.377-3.212-7.126-3.793-7.707c-0.583-0.582-1.896-0.673-3.903-0.273c-0.193,0.039-0.371,0.134-0.511,0.273
+                            c-0.243,0.243-5.929,6.04-3.227,13.066c2.966,7.711,10.579,16.674,20.285,18.13c1.103,0.165,2.137,0.247,3.105,0.247
+                            c5.71,0,9.08-2.873,10.029-8.572C43.556,32.747,43.355,32.331,42.985,32.126z M30.648,39.511
+                            c-10.264-1.539-16.729-11.708-18.715-16.87c-1.97-5.12,1.663-9.685,2.575-10.717c0.742-0.126,1.523-0.179,1.849-0.128
+                            c0.681,0.947,3.039,5.402,3.143,6.204c0,0.525-0.171,1.256-2.207,3.293C17.105,21.48,17,21.734,17,22c0,5.236,11.044,12.5,13,12.5
+                            c1.701,0,3.919-2.859,5.182-4.722c0.073,0.003,0.196,0.028,0.371,0.116c0.36,0.181,0.984,0.588,1.773,1.104
+                            c1.042,0.681,2.426,1.585,4.06,2.522C40.644,37.09,38.57,40.701,30.648,39.511z"
+                        />
+                      </g>
+                    </g>
+                    <g></g>
+                    <g></g>
+                    <g></g>
+                    <g></g>
+                    <g></g>
+                    <g></g>
+                    <g></g>
+                    <g></g>
+                    <g></g>
+                    <g></g>
+                    <g></g>
+                    <g></g>
+                    <g></g>
+                    <g></g>
+                    <g></g>
+                  </svg>
+                </div>
+              </a>
+              <!-- telegram icon -->
+              <a href="#">
+                <div style="width: 17px">
+                  <svg
+                    width="24px"
+                    height="24px"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M13.5469 12.638C12.3375 13.7944 11.7213 14.6466 11.2687 15.205C11.9205 15.6009 16.6293 18.4898 18.9828 20C19.2621 13.9086 20.444 7.46193 21 5C16.4379 6.15736 7.09914 10.0761 3 11.8909L8.0431 13.7944C9.55894 12.7925 13.3725 10.4133 16.5 8.91181"
+                      stroke="black"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </div>
+              </a>
+            </div>
+            <!-- continue -->
+            <div
+              class="col-sm-12 col-sx-12 col-md-6 d-flex  align-items-center px-4" style="width: fit-content;"
+             >
+              <a href="#" class="card-text">ادامه مطلب</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
 
     <!-- Footer -->
     <div class="py-4 bg-dark text-white">
